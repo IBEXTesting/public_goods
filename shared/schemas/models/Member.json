@@ -1,0 +1,24 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Member",
+  "description": "One player's endowment and return in the heterogeneous treatment.",
+  "type": "object",
+  "properties": {
+    "endowment": {
+      "type": "number",
+      "exclusiveMinimum": 0,
+      "description": "Tokens received every round."
+    },
+    "mpcr": {
+      "type": "number",
+      "exclusiveMinimum": 0,
+      "exclusiveMaximum": 1,
+      "description": "Points this player gains for each token in the pool."
+    }
+  },
+  "required": [
+    "endowment",
+    "mpcr"
+  ],
+  "additionalProperties": false
+}

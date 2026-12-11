@@ -1,0 +1,85 @@
+{
+  "$schema": "standard:games/common/definition/GameDefinition.json",
+  "description": "A group decides at the same time how many tokens to keep and how many to put into a public pool. The pool pays every player for every token in it, whoever put it there. Treatments: a provision threshold, punishment or reward points, and unequal endowments or returns.",
+  "examples": [
+    {
+      "id": "person",
+      "label": "Linear, with three bots",
+      "description": "You are player 1 for 10 rounds. One bot contributes everything, one follows the others, one contributes nothing.",
+      "file": "play.json"
+    },
+    {
+      "id": "threshold",
+      "label": "Threshold, with three bots",
+      "description": "As above, but the pool pays only from 40 tokens; below that, contributions are returned.",
+      "file": "threshold.json"
+    },
+    {
+      "id": "punishment",
+      "label": "Punishment, with three bots",
+      "description": "As above, but after each round players may assign up to 5 punishment points. One bot punishes the lowest contributor.",
+      "file": "punishment.json"
+    },
+    {
+      "id": "heterogeneous",
+      "label": "Heterogeneous, with three bots",
+      "description": "As the linear game, but two players receive 30 tokens and two receive 10.",
+      "file": "heterogeneous.json"
+    },
+    {
+      "id": "automata",
+      "label": "Bots only",
+      "description": "Four bots in the punishment treatment, three rounds. The game the tests record.",
+      "file": "automata.json"
+    }
+  ],
+  "roles": [
+    "member"
+  ],
+  "phases": [
+    {
+      "name": "introduction",
+      "components": [
+        {
+          "type": "standard:ready"
+        }
+      ]
+    },
+    {
+      "name": "contribution",
+      "components": [
+        {
+          "type": "game:components/contribution"
+        },
+        {
+          "type": "standard:phase_timeout"
+        }
+      ]
+    },
+    {
+      "name": "sanction",
+      "components": [
+        {
+          "type": "game:components/sanction"
+        },
+        {
+          "type": "standard:phase_timeout"
+        }
+      ]
+    },
+    {
+      "name": "results",
+      "components": [
+        {
+          "type": "game:components/results"
+        },
+        {
+          "type": "standard:ready"
+        },
+        {
+          "type": "standard:phase_timeout"
+        }
+      ]
+    }
+  ]
+}

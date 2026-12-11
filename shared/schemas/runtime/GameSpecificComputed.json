@@ -1,0 +1,48 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "GameSpecificComputed",
+  "description": "Runtime computed data for a public_goods session. Cleared at the start of each round. Every map is keyed by player number.",
+  "x-meta": {
+    "extends": "standard:games/common/runtime/GameGenericComputed"
+  },
+  "allOf": [
+    {
+      "$ref": "standard:games/common/runtime/GameGenericComputed.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "totalRounds": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "Rounds in the game, added to every snapshot by GameSpecificInstance."
+        },
+        "own": {
+          "type": "object",
+          "additionalProperties": {
+            "$ref": "game:models/OwnPosition.json"
+          },
+          "description": "Written by RoundBeginningHook. Each player's snapshot carries only their own entry."
+        },
+        "contributions": {
+          "type": "object",
+          "additionalProperties": {
+            "$ref": "game:models/Contribution.json"
+          },
+          "description": "Written by ContributionAfterPhaseHook. Each player's snapshot carries only their own entry."
+        },
+        "sanctions": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "array",
+            "items": {
+              "$ref": "game:models/Assignment.json"
+            }
+          },
+          "description": "Points each player assigned, written by SanctionAfterPhaseHook. Never in a snapshot: the targets would identify the anonymous rows."
+        }
+      },
+      "additionalProperties": false
+    }
+  ]
+}

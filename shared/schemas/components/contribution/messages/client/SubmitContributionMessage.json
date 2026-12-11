@@ -1,0 +1,28 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "SubmitContributionMessage",
+  "x-meta": {
+    "extends": "standard:components/common/messages/client/ClientMessage"
+  },
+  "allOf": [
+    {
+      "$ref": "standard:components/common/messages/client/ClientMessage.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "meta": {
+          "$ref": "game:components/contribution/messages/client/SubmitContributionMeta.json"
+        },
+        "payload": {
+          "$ref": "game:components/contribution/messages/client/SubmitContributionPayload.json"
+        }
+      },
+      "required": [
+        "meta",
+        "payload"
+      ],
+      "additionalProperties": false
+    }
+  ]
+}

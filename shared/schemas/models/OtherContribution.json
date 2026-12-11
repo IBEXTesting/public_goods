@@ -1,0 +1,29 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "OtherContribution",
+  "description": "Another player's contribution as one player sees it.",
+  "type": "object",
+  "properties": {
+    "player": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 1,
+      "x-meta": {
+        "tsType": "number | null"
+      },
+      "description": "Player number; null unless the treatment reveals identities."
+    },
+    "contribution": {
+      "type": "number",
+      "minimum": 0,
+      "description": "Tokens contributed."
+    }
+  },
+  "required": [
+    "player",
+    "contribution"
+  ],
+  "additionalProperties": false
+}

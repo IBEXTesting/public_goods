@@ -1,0 +1,1474 @@
+{
+  "gameId": "1",
+  "format": 1,
+  "game": "local.public_goods",
+  "identity": {
+    "configurationHash": "bdc226d658694393cefc364c9459d41bf1476d829bd0ae74dfed3e1cdf44c862",
+    "gameDefinitionHash": "18f9c342b0a0cfba094d57c4e3da47638487cf8acfd0d59c8b07b184eee46b1b",
+    "actorMapHash": "27c5749a91a02507125bb40d23508094c23b0bb2aa37a4767427c29b1fec935f",
+    "resolvedInputsHash": "e8a2803009f0bd8c4ac4fad87c95d2001f1c5188bfd407076a1f2c6bf4140ea5"
+  },
+  "config": {
+    "rounds": 3,
+    "players": {
+      "definitions": [
+        {
+          "role": "member",
+          "playerNumber": 1,
+          "automaton": {
+            "strategy": "full_contributor"
+          }
+        },
+        {
+          "role": "member",
+          "playerNumber": 2,
+          "automaton": {
+            "strategy": "conditional_cooperator"
+          }
+        },
+        {
+          "role": "member",
+          "playerNumber": 3,
+          "automaton": {
+            "strategy": "free_rider"
+          }
+        },
+        {
+          "role": "member",
+          "playerNumber": 4,
+          "automaton": {
+            "strategy": "sanctioner"
+          }
+        }
+      ]
+    },
+    "phaseConfigurations": {
+      "contribution": {
+        "standard:phase_timeout": {
+          "seconds": 60
+        }
+      },
+      "sanction": {
+        "standard:phase_timeout": {
+          "seconds": 60
+        }
+      },
+      "results": {
+        "standard:phase_timeout": {
+          "seconds": 60
+        }
+      }
+    },
+    "properties": {
+      "primitive": {
+        "endowment": 20,
+        "mpcr": 0.4,
+        "wholeTokens": true,
+        "elicitBeliefs": false,
+        "revealIds": false,
+        "sanctions": {
+          "cost": 1,
+          "effect": -3,
+          "budget": 5
+        }
+      }
+    }
+  },
+  "resolved": {
+    "rounds": 3,
+    "players": {
+      "definitions": [
+        {
+          "role": "member",
+          "playerNumber": 1,
+          "automaton": {
+            "strategy": "full_contributor"
+          }
+        },
+        {
+          "role": "member",
+          "playerNumber": 2,
+          "automaton": {
+            "strategy": "conditional_cooperator"
+          }
+        },
+        {
+          "role": "member",
+          "playerNumber": 3,
+          "automaton": {
+            "strategy": "free_rider"
+          }
+        },
+        {
+          "role": "member",
+          "playerNumber": 4,
+          "automaton": {
+            "strategy": "sanctioner"
+          }
+        }
+      ]
+    },
+    "phaseConfigurations": {
+      "contribution": {
+        "standard:phase_timeout": {
+          "seconds": 60
+        }
+      },
+      "sanction": {
+        "standard:phase_timeout": {
+          "seconds": 60
+        }
+      },
+      "results": {
+        "standard:phase_timeout": {
+          "seconds": 60
+        }
+      }
+    },
+    "properties": {
+      "primitive": {
+        "endowment": 20,
+        "mpcr": 0.4,
+        "wholeTokens": true,
+        "elicitBeliefs": false,
+        "revealIds": false,
+        "sanctions": {
+          "cost": 1,
+          "effect": -3,
+          "budget": 5
+        }
+      }
+    }
+  },
+  "rounds": [
+    {
+      "round": 1,
+      "phases": [
+        {
+          "phase": "introduction",
+          "components": [
+            {
+              "type": "standard:ready",
+              "config": {}
+            }
+          ],
+          "events": [
+            {
+              "type": "message",
+              "eventKey": "standard:ready@ready",
+              "playerNumber": 1,
+              "raw": {
+                "meta": {
+                  "type": "ready",
+                  "component": {
+                    "type": "standard:ready"
+                  }
+                },
+                "payload": {}
+              },
+              "raw_seq": 14,
+              "gametime": 26,
+              "outcome": {
+                "disposition": "handled",
+                "sent": 1
+              }
+            },
+            {
+              "type": "message",
+              "eventKey": "standard:ready@ready",
+              "playerNumber": 2,
+              "raw": {
+                "meta": {
+                  "type": "ready",
+                  "component": {
+                    "type": "standard:ready"
+                  }
+                },
+                "payload": {}
+              },
+              "raw_seq": 21,
+              "gametime": 42,
+              "outcome": {
+                "disposition": "handled",
+                "sent": 1
+              }
+            },
+            {
+              "type": "message",
+              "eventKey": "standard:ready@ready",
+              "playerNumber": 3,
+              "raw": {
+                "meta": {
+                  "type": "ready",
+                  "component": {
+                    "type": "standard:ready"
+                  }
+                },
+                "payload": {}
+              },
+              "raw_seq": 28,
+              "gametime": 43,
+              "outcome": {
+                "disposition": "handled",
+                "sent": 1
+              }
+            },
+            {
+              "type": "message",
+              "eventKey": "standard:ready@ready",
+              "playerNumber": 4,
+              "raw": {
+                "meta": {
+                  "type": "ready",
+                  "component": {
+                    "type": "standard:ready"
+                  }
+                },
+                "payload": {}
+              },
+              "raw_seq": 35,
+              "gametime": 43,
+              "outcome": {
+                "disposition": "handled",
+                "sent": 1
+              }
+            }
+          ],
+          "ended": {
+            "by": "rules",
+            "gametime": 43,
+            "after": 4
+          }
+        },
+        {
+          "phase": "contribution",
+          "components": [
+            {
+              "type": "game:components/contribution",
+              "config": {}
+            },
+            {
+              "type": "standard:phase_timeout",
+              "config": {
+                "seconds": 60
+              }
+            }
+          ],
+          "events": [
+            {
+              "type": "message",
+              "eventKey": "game:components/contribution@submit-contribution",
+              "playerNumber": 1,
+              "raw": {
+                "meta": {
+                  "type": "submit-contribution",
+                  "component": {
+                    "type": "game:components/contribution"
+                  }
+                },
+                "payload": {
+                  "contribution": 20
+                }
+              },
+              "raw_seq": 45,
+              "gametime": 49,
+              "outcome": {
+                "disposition": "handled",
+                "sent": 2
+              }
+            },
+            {
+              "type": "message",
+              "eventKey": "game:components/contribution@submit-contribution",
+              "playerNumber": 2,
+              "raw": {
+                "meta": {
+                  "type": "submit-contribution",
+                  "component": {
+                    "type": "game:components/contribution"
+                  }
+                },
+                "payload": {
+                  "contribution": 10
+                }
+              },
+              "raw_seq": 51,
+              "gametime": 58,
+              "outcome": {
+                "disposition": "handled",
+                "sent": 2
+              }
+            },
+            {
+              "type": "message",
+              "eventKey": "game:components/contribution@submit-contribution",
+              "playerNumber": 3,
+              "raw": {
+                "meta": {
+                  "type": "submit-contribution",
+                  "component": {
+                    "type": "game:components/contribution"
+                  }
+                },
+                "payload": {
+                  "contribution": 0
+                }
+              },
+              "raw_seq": 57,
+              "gametime": 58,
+              "outcome": {
+                "disposition": "handled",
+                "sent": 2
+              }
+            },
+            {
+              "type": "message",
+              "eventKey": "game:components/contribution@submit-contribution",
+              "playerNumber": 4,
+              "raw": {
+                "meta": {
+                  "type": "submit-contribution",
+                  "component": {
+                    "type": "game:components/contribution"
+                  }
+                },
+                "payload": {
+                  "contribution": 20
+                }
+              },
+              "raw_seq": 63,
+              "gametime": 59,
+              "outcome": {
+                "disposition": "handled",
+                "sent": 2
+              }
+            }
+          ],
+          "ended": {
+            "by": "rules",
+            "gametime": 59,
+            "after": 4
+          }
+        },
+        {
+          "phase": "sanction",
+          "components": [
+            {
+              "type": "game:components/sanction",
+              "config": {}
+            },
+            {
+              "type": "standard:phase_timeout",
+              "config": {
+                "seconds": 60
+              }
+            }
+          ],
+          "events": [
+            {
+              "type": "message",
+              "eventKey": "game:components/sanction@submit-sanctions",
+              "playerNumber": 1,
+              "raw": {
+                "meta": {
+                  "type": "submit-sanctions",
+                  "component": {
+                    "type": "game:components/sanction"
+                  }
+                },
+                "payload": {
+                  "points": [
+                    0,
+                    0,
+                    0
+                  ]
+                }
+              },
+              "raw_seq": 82,
+              "gametime": 64,
+              "outcome": {
+                "disposition": "handled",
+                "sent": 2
+              }
+            },
+            {
+              "type": "message",
+              "eventKey": "game:components/sanction@submit-sanctions",
+              "playerNumber": 2,
+              "raw": {
+                "meta": {
+                  "type": "submit-sanctions",
+                  "component": {
+                    "type": "game:components/sanction"
+                  }
+                },
+                "payload": {
+                  "points": [
+                    0,
+                    0,
+                    0
+                  ]
+                }
+              },
+              "raw_seq": 88,
+              "gametime": 69,
+              "outcome": {
+                "disposition": "handled",
+                "sent": 2
+              }
+            },
+            {
+              "type": "message",
+              "eventKey": "game:components/sanction@submit-sanctions",
+              "playerNumber": 3,
+              "raw": {
+                "meta": {
+                  "type": "submit-sanctions",
+                  "component": {
+                    "type": "game:components/sanction"
+                  }
+                },
+                "payload": {
+                  "points": [
+                    0,
+                    0,
+                    0
+                  ]
+                }
+              },
+              "raw_seq": 94,
+              "gametime": 70,
+              "outcome": {
+                "disposition": "handled",
+                "sent": 2
+              }
+            },
+            {
+              "type": "message",
+              "eventKey": "game:components/sanction@submit-sanctions",
+              "playerNumber": 4,
+              "raw": {
+                "meta": {
+                  "type": "submit-sanctions",
+                  "component": {
+                    "type": "game:components/sanction"
+                  }
+                },
+                "payload": {
+                  "points": [
+                    0,
+                    0,
+                    5
+                  ]
+                }
+              },
+              "raw_seq": 100,
+              "gametime": 70,
+              "outcome": {
+                "disposition": "handled",
+                "sent": 2
+              }
+            }
+          ],
+          "ended": {
+            "by": "rules",
+            "gametime": 70,
+            "after": 4
+          }
+        },
+        {
+          "phase": "results",
+          "components": [
+            {
+              "type": "game:components/results",
+              "config": {}
+            },
+            {
+              "type": "standard:ready",
+              "config": {}
+            },
+            {
+              "type": "standard:phase_timeout",
+              "config": {
+                "seconds": 60
+              }
+            }
+          ],
+          "events": [
+            {
+              "type": "message",
+              "eventKey": "standard:ready@ready",
+              "playerNumber": 1,
+              "raw": {
+                "meta": {
+                  "type": "ready",
+                  "component": {
+                    "type": "standard:ready"
+                  }
+                },
+                "payload": {}
+              },
+              "raw_seq": 119,
+              "gametime": 75,
+              "outcome": {
+                "disposition": "handled",
+                "sent": 1
+              }
+            },
+            {
+              "type": "message",
+              "eventKey": "standard:ready@ready",
+              "playerNumber": 2,
+              "raw": {
+                "meta": {
+                  "type": "ready",
+                  "component": {
+                    "type": "standard:ready"
+                  }
+                },
+                "payload": {}
+              },
+              "raw_seq": 123,
+              "gametime": 75,
+              "outcome": {
+                "disposition": "handled",
+                "sent": 1
+              }
+            },
+            {
+              "type": "message",
+              "eventKey": "standard:ready@ready",
+              "playerNumber": 3,
+              "raw": {
+                "meta": {
+                  "type": "ready",
+                  "component": {
+                    "type": "standard:ready"
+                  }
+                },
+                "payload": {}
+              },
+              "raw_seq": 127,
+              "gametime": 75,
+              "outcome": {
+                "disposition": "handled",
+                "sent": 1
+              }
+            },
+            {
+              "type": "message",
+              "eventKey": "standard:ready@ready",
+              "playerNumber": 4,
+              "raw": {
+                "meta": {
+                  "type": "ready",
+                  "component": {
+                    "type": "standard:ready"
+                  }
+                },
+                "payload": {}
+              },
+              "raw_seq": 131,
+              "gametime": 76,
+              "outcome": {
+                "disposition": "handled",
+                "sent": 1
+              }
+            }
+          ],
+          "ended": {
+            "by": "rules",
+            "gametime": 76,
+            "after": 4
+          }
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "phases": [
+        {
+          "phase": "introduction",
+          "components": [
+            {
+              "type": "standard:ready",
+              "config": {}
+            }
+          ],
+          "events": [
+            {
+              "type": "message",
+              "eventKey": "standard:ready@ready",
+              "playerNumber": 1,
+              "raw": {
+                "meta": {
+                  "type": "ready",
+                  "component": {
+                    "type": "standard:ready"
+                  }
+                },
+                "payload": {}
+              },
+              "raw_seq": 146,
+              "gametime": 79,
+              "outcome": {
+                "disposition": "handled",
+                "sent": 1
+              }
+            },
+            {
+              "type": "message",
+              "eventKey": "standard:ready@ready",
+              "playerNumber": 2,
+              "raw": {
+                "meta": {
+                  "type": "ready",
+                  "component": {
+                    "type": "standard:ready"
+                  }
+                },
+                "payload": {}
+              },
+              "raw_seq": 150,
+              "gametime": 79,
+              "outcome": {
+                "disposition": "handled",
+                "sent": 1
+              }
+            },
+            {
+              "type": "message",
+              "eventKey": "standard:ready@ready",
+              "playerNumber": 3,
+              "raw": {
+                "meta": {
+                  "type": "ready",
+                  "component": {
+                    "type": "standard:ready"
+                  }
+                },
+                "payload": {}
+              },
+              "raw_seq": 154,
+              "gametime": 79,
+              "outcome": {
+                "disposition": "handled",
+                "sent": 1
+              }
+            },
+            {
+              "type": "message",
+              "eventKey": "standard:ready@ready",
+              "playerNumber": 4,
+              "raw": {
+                "meta": {
+                  "type": "ready",
+                  "component": {
+                    "type": "standard:ready"
+                  }
+                },
+                "payload": {}
+              },
+              "raw_seq": 158,
+              "gametime": 79,
+              "outcome": {
+                "disposition": "handled",
+                "sent": 1
+              }
+            }
+          ],
+          "ended": {
+            "by": "rules",
+            "gametime": 79,
+            "after": 4
+          }
+        },
+        {
+          "phase": "contribution",
+          "components": [
+            {
+              "type": "game:components/contribution",
+              "config": {}
+            },
+            {
+              "type": "standard:phase_timeout",
+              "config": {
+                "seconds": 60
+              }
+            }
+          ],
+          "events": [
+            {
+              "type": "message",
+              "eventKey": "game:components/contribution@submit-contribution",
+              "playerNumber": 1,
+              "raw": {
+                "meta": {
+                  "type": "submit-contribution",
+                  "component": {
+                    "type": "game:components/contribution"
+                  }
+                },
+                "payload": {
+                  "contribution": 20
+                }
+              },
+              "raw_seq": 175,
+              "gametime": 81,
+              "outcome": {
+                "disposition": "handled",
+                "sent": 2
+              }
+            },
+            {
+              "type": "message",
+              "eventKey": "game:components/contribution@submit-contribution",
+              "playerNumber": 2,
+              "raw": {
+                "meta": {
+                  "type": "submit-contribution",
+                  "component": {
+                    "type": "game:components/contribution"
+                  }
+                },
+                "payload": {
+                  "contribution": 13
+                }
+              },
+              "raw_seq": 181,
+              "gametime": 81,
+              "outcome": {
+                "disposition": "handled",
+                "sent": 2
+              }
+            },
+            {
+              "type": "message",
+              "eventKey": "game:components/contribution@submit-contribution",
+              "playerNumber": 3,
+              "raw": {
+                "meta": {
+                  "type": "submit-contribution",
+                  "component": {
+                    "type": "game:components/contribution"
+                  }
+                },
+                "payload": {
+                  "contribution": 0
+                }
+              },
+              "raw_seq": 187,
+              "gametime": 81,
+              "outcome": {
+                "disposition": "handled",
+                "sent": 2
+              }
+            },
+            {
+              "type": "message",
+              "eventKey": "game:components/contribution@submit-contribution",
+              "playerNumber": 4,
+              "raw": {
+                "meta": {
+                  "type": "submit-contribution",
+                  "component": {
+                    "type": "game:components/contribution"
+                  }
+                },
+                "payload": {
+                  "contribution": 20
+                }
+              },
+              "raw_seq": 193,
+              "gametime": 81,
+              "outcome": {
+                "disposition": "handled",
+                "sent": 2
+              }
+            }
+          ],
+          "ended": {
+            "by": "rules",
+            "gametime": 81,
+            "after": 4
+          }
+        },
+        {
+          "phase": "sanction",
+          "components": [
+            {
+              "type": "game:components/sanction",
+              "config": {}
+            },
+            {
+              "type": "standard:phase_timeout",
+              "config": {
+                "seconds": 60
+              }
+            }
+          ],
+          "events": [
+            {
+              "type": "message",
+              "eventKey": "game:components/sanction@submit-sanctions",
+              "playerNumber": 1,
+              "raw": {
+                "meta": {
+                  "type": "submit-sanctions",
+                  "component": {
+                    "type": "game:components/sanction"
+                  }
+                },
+                "payload": {
+                  "points": [
+                    0,
+                    0,
+                    0
+                  ]
+                }
+              },
+              "raw_seq": 212,
+              "gametime": 84,
+              "outcome": {
+                "disposition": "handled",
+                "sent": 2
+              }
+            },
+            {
+              "type": "message",
+              "eventKey": "game:components/sanction@submit-sanctions",
+              "playerNumber": 2,
+              "raw": {
+                "meta": {
+                  "type": "submit-sanctions",
+                  "component": {
+                    "type": "game:components/sanction"
+                  }
+                },
+                "payload": {
+                  "points": [
+                    0,
+                    0,
+                    0
+                  ]
+                }
+              },
+              "raw_seq": 218,
+              "gametime": 84,
+              "outcome": {
+                "disposition": "handled",
+                "sent": 2
+              }
+            },
+            {
+              "type": "message",
+              "eventKey": "game:components/sanction@submit-sanctions",
+              "playerNumber": 3,
+              "raw": {
+                "meta": {
+                  "type": "submit-sanctions",
+                  "component": {
+                    "type": "game:components/sanction"
+                  }
+                },
+                "payload": {
+                  "points": [
+                    0,
+                    0,
+                    0
+                  ]
+                }
+              },
+              "raw_seq": 224,
+              "gametime": 84,
+              "outcome": {
+                "disposition": "handled",
+                "sent": 2
+              }
+            },
+            {
+              "type": "message",
+              "eventKey": "game:components/sanction@submit-sanctions",
+              "playerNumber": 4,
+              "raw": {
+                "meta": {
+                  "type": "submit-sanctions",
+                  "component": {
+                    "type": "game:components/sanction"
+                  }
+                },
+                "payload": {
+                  "points": [
+                    0,
+                    0,
+                    5
+                  ]
+                }
+              },
+              "raw_seq": 230,
+              "gametime": 84,
+              "outcome": {
+                "disposition": "handled",
+                "sent": 2
+              }
+            }
+          ],
+          "ended": {
+            "by": "rules",
+            "gametime": 84,
+            "after": 4
+          }
+        },
+        {
+          "phase": "results",
+          "components": [
+            {
+              "type": "game:components/results",
+              "config": {}
+            },
+            {
+              "type": "standard:ready",
+              "config": {}
+            },
+            {
+              "type": "standard:phase_timeout",
+              "config": {
+                "seconds": 60
+              }
+            }
+          ],
+          "events": [
+            {
+              "type": "message",
+              "eventKey": "standard:ready@ready",
+              "playerNumber": 1,
+              "raw": {
+                "meta": {
+                  "type": "ready",
+                  "component": {
+                    "type": "standard:ready"
+                  }
+                },
+                "payload": {}
+              },
+              "raw_seq": 249,
+              "gametime": 88,
+              "outcome": {
+                "disposition": "handled",
+                "sent": 1
+              }
+            },
+            {
+              "type": "message",
+              "eventKey": "standard:ready@ready",
+              "playerNumber": 2,
+              "raw": {
+                "meta": {
+                  "type": "ready",
+                  "component": {
+                    "type": "standard:ready"
+                  }
+                },
+                "payload": {}
+              },
+              "raw_seq": 253,
+              "gametime": 88,
+              "outcome": {
+                "disposition": "handled",
+                "sent": 1
+              }
+            },
+            {
+              "type": "message",
+              "eventKey": "standard:ready@ready",
+              "playerNumber": 3,
+              "raw": {
+                "meta": {
+                  "type": "ready",
+                  "component": {
+                    "type": "standard:ready"
+                  }
+                },
+                "payload": {}
+              },
+              "raw_seq": 257,
+              "gametime": 88,
+              "outcome": {
+                "disposition": "handled",
+                "sent": 1
+              }
+            },
+            {
+              "type": "message",
+              "eventKey": "standard:ready@ready",
+              "playerNumber": 4,
+              "raw": {
+                "meta": {
+                  "type": "ready",
+                  "component": {
+                    "type": "standard:ready"
+                  }
+                },
+                "payload": {}
+              },
+              "raw_seq": 261,
+              "gametime": 88,
+              "outcome": {
+                "disposition": "handled",
+                "sent": 1
+              }
+            }
+          ],
+          "ended": {
+            "by": "rules",
+            "gametime": 88,
+            "after": 4
+          }
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "phases": [
+        {
+          "phase": "introduction",
+          "components": [
+            {
+              "type": "standard:ready",
+              "config": {}
+            }
+          ],
+          "events": [
+            {
+              "type": "message",
+              "eventKey": "standard:ready@ready",
+              "playerNumber": 1,
+              "raw": {
+                "meta": {
+                  "type": "ready",
+                  "component": {
+                    "type": "standard:ready"
+                  }
+                },
+                "payload": {}
+              },
+              "raw_seq": 276,
+              "gametime": 91,
+              "outcome": {
+                "disposition": "handled",
+                "sent": 1
+              }
+            },
+            {
+              "type": "message",
+              "eventKey": "standard:ready@ready",
+              "playerNumber": 2,
+              "raw": {
+                "meta": {
+                  "type": "ready",
+                  "component": {
+                    "type": "standard:ready"
+                  }
+                },
+                "payload": {}
+              },
+              "raw_seq": 280,
+              "gametime": 91,
+              "outcome": {
+                "disposition": "handled",
+                "sent": 1
+              }
+            },
+            {
+              "type": "message",
+              "eventKey": "standard:ready@ready",
+              "playerNumber": 3,
+              "raw": {
+                "meta": {
+                  "type": "ready",
+                  "component": {
+                    "type": "standard:ready"
+                  }
+                },
+                "payload": {}
+              },
+              "raw_seq": 284,
+              "gametime": 91,
+              "outcome": {
+                "disposition": "handled",
+                "sent": 1
+              }
+            },
+            {
+              "type": "message",
+              "eventKey": "standard:ready@ready",
+              "playerNumber": 4,
+              "raw": {
+                "meta": {
+                  "type": "ready",
+                  "component": {
+                    "type": "standard:ready"
+                  }
+                },
+                "payload": {}
+              },
+              "raw_seq": 288,
+              "gametime": 91,
+              "outcome": {
+                "disposition": "handled",
+                "sent": 1
+              }
+            }
+          ],
+          "ended": {
+            "by": "rules",
+            "gametime": 91,
+            "after": 4
+          }
+        },
+        {
+          "phase": "contribution",
+          "components": [
+            {
+              "type": "game:components/contribution",
+              "config": {}
+            },
+            {
+              "type": "standard:phase_timeout",
+              "config": {
+                "seconds": 60
+              }
+            }
+          ],
+          "events": [
+            {
+              "type": "message",
+              "eventKey": "game:components/contribution@submit-contribution",
+              "playerNumber": 1,
+              "raw": {
+                "meta": {
+                  "type": "submit-contribution",
+                  "component": {
+                    "type": "game:components/contribution"
+                  }
+                },
+                "payload": {
+                  "contribution": 20
+                }
+              },
+              "raw_seq": 305,
+              "gametime": 94,
+              "outcome": {
+                "disposition": "handled",
+                "sent": 2
+              }
+            },
+            {
+              "type": "message",
+              "eventKey": "game:components/contribution@submit-contribution",
+              "playerNumber": 2,
+              "raw": {
+                "meta": {
+                  "type": "submit-contribution",
+                  "component": {
+                    "type": "game:components/contribution"
+                  }
+                },
+                "payload": {
+                  "contribution": 13
+                }
+              },
+              "raw_seq": 311,
+              "gametime": 94,
+              "outcome": {
+                "disposition": "handled",
+                "sent": 2
+              }
+            },
+            {
+              "type": "message",
+              "eventKey": "game:components/contribution@submit-contribution",
+              "playerNumber": 3,
+              "raw": {
+                "meta": {
+                  "type": "submit-contribution",
+                  "component": {
+                    "type": "game:components/contribution"
+                  }
+                },
+                "payload": {
+                  "contribution": 0
+                }
+              },
+              "raw_seq": 317,
+              "gametime": 94,
+              "outcome": {
+                "disposition": "handled",
+                "sent": 2
+              }
+            },
+            {
+              "type": "message",
+              "eventKey": "game:components/contribution@submit-contribution",
+              "playerNumber": 4,
+              "raw": {
+                "meta": {
+                  "type": "submit-contribution",
+                  "component": {
+                    "type": "game:components/contribution"
+                  }
+                },
+                "payload": {
+                  "contribution": 20
+                }
+              },
+              "raw_seq": 323,
+              "gametime": 94,
+              "outcome": {
+                "disposition": "handled",
+                "sent": 2
+              }
+            }
+          ],
+          "ended": {
+            "by": "rules",
+            "gametime": 94,
+            "after": 4
+          }
+        },
+        {
+          "phase": "sanction",
+          "components": [
+            {
+              "type": "game:components/sanction",
+              "config": {}
+            },
+            {
+              "type": "standard:phase_timeout",
+              "config": {
+                "seconds": 60
+              }
+            }
+          ],
+          "events": [
+            {
+              "type": "message",
+              "eventKey": "game:components/sanction@submit-sanctions",
+              "playerNumber": 1,
+              "raw": {
+                "meta": {
+                  "type": "submit-sanctions",
+                  "component": {
+                    "type": "game:components/sanction"
+                  }
+                },
+                "payload": {
+                  "points": [
+                    0,
+                    0,
+                    0
+                  ]
+                }
+              },
+              "raw_seq": 342,
+              "gametime": 97,
+              "outcome": {
+                "disposition": "handled",
+                "sent": 2
+              }
+            },
+            {
+              "type": "message",
+              "eventKey": "game:components/sanction@submit-sanctions",
+              "playerNumber": 2,
+              "raw": {
+                "meta": {
+                  "type": "submit-sanctions",
+                  "component": {
+                    "type": "game:components/sanction"
+                  }
+                },
+                "payload": {
+                  "points": [
+                    0,
+                    0,
+                    0
+                  ]
+                }
+              },
+              "raw_seq": 348,
+              "gametime": 97,
+              "outcome": {
+                "disposition": "handled",
+                "sent": 2
+              }
+            },
+            {
+              "type": "message",
+              "eventKey": "game:components/sanction@submit-sanctions",
+              "playerNumber": 3,
+              "raw": {
+                "meta": {
+                  "type": "submit-sanctions",
+                  "component": {
+                    "type": "game:components/sanction"
+                  }
+                },
+                "payload": {
+                  "points": [
+                    0,
+                    0,
+                    0
+                  ]
+                }
+              },
+              "raw_seq": 354,
+              "gametime": 97,
+              "outcome": {
+                "disposition": "handled",
+                "sent": 2
+              }
+            },
+            {
+              "type": "message",
+              "eventKey": "game:components/sanction@submit-sanctions",
+              "playerNumber": 4,
+              "raw": {
+                "meta": {
+                  "type": "submit-sanctions",
+                  "component": {
+                    "type": "game:components/sanction"
+                  }
+                },
+                "payload": {
+                  "points": [
+                    0,
+                    0,
+                    5
+                  ]
+                }
+              },
+              "raw_seq": 360,
+              "gametime": 97,
+              "outcome": {
+                "disposition": "handled",
+                "sent": 2
+              }
+            }
+          ],
+          "ended": {
+            "by": "rules",
+            "gametime": 97,
+            "after": 4
+          }
+        },
+        {
+          "phase": "results",
+          "components": [
+            {
+              "type": "game:components/results",
+              "config": {}
+            },
+            {
+              "type": "standard:ready",
+              "config": {}
+            },
+            {
+              "type": "standard:phase_timeout",
+              "config": {
+                "seconds": 60
+              }
+            }
+          ],
+          "events": [
+            {
+              "type": "message",
+              "eventKey": "standard:ready@ready",
+              "playerNumber": 1,
+              "raw": {
+                "meta": {
+                  "type": "ready",
+                  "component": {
+                    "type": "standard:ready"
+                  }
+                },
+                "payload": {}
+              },
+              "raw_seq": 379,
+              "gametime": 101,
+              "outcome": {
+                "disposition": "handled",
+                "sent": 1
+              }
+            },
+            {
+              "type": "message",
+              "eventKey": "standard:ready@ready",
+              "playerNumber": 2,
+              "raw": {
+                "meta": {
+                  "type": "ready",
+                  "component": {
+                    "type": "standard:ready"
+                  }
+                },
+                "payload": {}
+              },
+              "raw_seq": 383,
+              "gametime": 101,
+              "outcome": {
+                "disposition": "handled",
+                "sent": 1
+              }
+            },
+            {
+              "type": "message",
+              "eventKey": "standard:ready@ready",
+              "playerNumber": 3,
+              "raw": {
+                "meta": {
+                  "type": "ready",
+                  "component": {
+                    "type": "standard:ready"
+                  }
+                },
+                "payload": {}
+              },
+              "raw_seq": 387,
+              "gametime": 101,
+              "outcome": {
+                "disposition": "handled",
+                "sent": 1
+              }
+            },
+            {
+              "type": "message",
+              "eventKey": "standard:ready@ready",
+              "playerNumber": 4,
+              "raw": {
+                "meta": {
+                  "type": "ready",
+                  "component": {
+                    "type": "standard:ready"
+                  }
+                },
+                "payload": {}
+              },
+              "raw_seq": 391,
+              "gametime": 101,
+              "outcome": {
+                "disposition": "handled",
+                "sent": 1
+              }
+            }
+          ],
+          "ended": {
+            "by": "rules",
+            "gametime": 101,
+            "after": 4
+          }
+        }
+      ]
+    }
+  ]
+}

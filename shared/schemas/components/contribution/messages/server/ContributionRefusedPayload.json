@@ -1,0 +1,25 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "ContributionRefusedPayload",
+  "description": "Sent to the player whose decision was refused.",
+  "x-meta": {
+    "extends": "standard:components/common/messages/server/MessagePayload"
+  },
+  "allOf": [
+    {
+      "$ref": "standard:components/common/messages/server/MessagePayload.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "reason": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "reason"
+      ],
+      "additionalProperties": false
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "SettledRound",
+  "description": "Everything that happened in one round.",
+  "type": "object",
+  "properties": {
+    "groupTotal": {
+      "type": "number",
+      "minimum": 0,
+      "description": "Tokens in the pool."
+    },
+    "provided": {
+      "type": "boolean",
+      "description": "Whether the pool paid; always true without a threshold."
+    },
+    "efficiency": {
+      "type": "number",
+      "description": "Sum of the payoffs divided by the sum of the endowments."
+    },
+    "players": {
+      "type": "object",
+      "additionalProperties": {
+        "$ref": "game:models/PlayerRound.json"
+      },
+      "description": "Keyed by player number. Private: each player sees only their own entry."
+    },
+    "rows": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "array",
+        "items": {
+          "$ref": "game:models/OutcomeRow.json"
+        }
+      },
+      "description": "The group's contributions and payoffs as each player sees them, keyed by player number. Each player sees only their own list."
+    }
+  },
+  "required": [
+    "groupTotal",
+    "provided",
+    "efficiency",
+    "players",
+    "rows"
+  ],
+  "additionalProperties": false
+}

@@ -1,0 +1,5740 @@
+[
+  {
+    "round": 1,
+    "phase": "introduction",
+    "before": {
+      "round": 1,
+      "phase": "introduction",
+      "properties": {
+        "computed": {
+          "own": {
+            "1": {
+              "endowment": 20,
+              "mpcr": 0.4,
+              "balance": 0
+            },
+            "2": {
+              "endowment": 20,
+              "mpcr": 0.4,
+              "balance": 0
+            },
+            "3": {
+              "endowment": 20,
+              "mpcr": 0.4,
+              "balance": 0
+            },
+            "4": {
+              "endowment": 20,
+              "mpcr": 0.4,
+              "balance": 0
+            }
+          }
+        },
+        "primitive": {
+          "endowment": 20,
+          "mpcr": 0.4,
+          "wholeTokens": true,
+          "elicitBeliefs": false,
+          "revealIds": false,
+          "sanctions": {
+            "cost": 1,
+            "effect": -3,
+            "budget": 5
+          }
+        }
+      },
+      "results": []
+    },
+    "after": {
+      "round": 1,
+      "phase": "introduction",
+      "properties": {
+        "computed": {
+          "own": {
+            "1": {
+              "endowment": 20,
+              "mpcr": 0.4,
+              "balance": 0
+            },
+            "2": {
+              "endowment": 20,
+              "mpcr": 0.4,
+              "balance": 0
+            },
+            "3": {
+              "endowment": 20,
+              "mpcr": 0.4,
+              "balance": 0
+            },
+            "4": {
+              "endowment": 20,
+              "mpcr": 0.4,
+              "balance": 0
+            }
+          }
+        },
+        "primitive": {
+          "endowment": 20,
+          "mpcr": 0.4,
+          "wholeTokens": true,
+          "elicitBeliefs": false,
+          "revealIds": false,
+          "sanctions": {
+            "cost": 1,
+            "effect": -3,
+            "budget": 5
+          }
+        }
+      },
+      "results": []
+    }
+  },
+  {
+    "round": 1,
+    "phase": "contribution",
+    "before": {
+      "round": 1,
+      "phase": "contribution",
+      "properties": {
+        "computed": {
+          "own": {
+            "1": {
+              "endowment": 20,
+              "mpcr": 0.4,
+              "balance": 0
+            },
+            "2": {
+              "endowment": 20,
+              "mpcr": 0.4,
+              "balance": 0
+            },
+            "3": {
+              "endowment": 20,
+              "mpcr": 0.4,
+              "balance": 0
+            },
+            "4": {
+              "endowment": 20,
+              "mpcr": 0.4,
+              "balance": 0
+            }
+          }
+        },
+        "primitive": {
+          "endowment": 20,
+          "mpcr": 0.4,
+          "wholeTokens": true,
+          "elicitBeliefs": false,
+          "revealIds": false,
+          "sanctions": {
+            "cost": 1,
+            "effect": -3,
+            "budget": 5
+          }
+        }
+      },
+      "results": []
+    },
+    "after": {
+      "round": 1,
+      "phase": "contribution",
+      "properties": {
+        "computed": {
+          "own": {
+            "1": {
+              "endowment": 20,
+              "mpcr": 0.4,
+              "balance": 0
+            },
+            "2": {
+              "endowment": 20,
+              "mpcr": 0.4,
+              "balance": 0
+            },
+            "3": {
+              "endowment": 20,
+              "mpcr": 0.4,
+              "balance": 0
+            },
+            "4": {
+              "endowment": 20,
+              "mpcr": 0.4,
+              "balance": 0
+            }
+          },
+          "contributions": {
+            "1": {
+              "contribution": 20,
+              "belief": null,
+              "submitted": true
+            },
+            "2": {
+              "contribution": 10,
+              "belief": null,
+              "submitted": true
+            },
+            "3": {
+              "contribution": 0,
+              "belief": null,
+              "submitted": true
+            },
+            "4": {
+              "contribution": 20,
+              "belief": null,
+              "submitted": true
+            }
+          }
+        },
+        "primitive": {
+          "endowment": 20,
+          "mpcr": 0.4,
+          "wholeTokens": true,
+          "elicitBeliefs": false,
+          "revealIds": false,
+          "sanctions": {
+            "cost": 1,
+            "effect": -3,
+            "budget": 5
+          }
+        }
+      },
+      "results": []
+    }
+  },
+  {
+    "round": 1,
+    "phase": "sanction",
+    "before": {
+      "round": 1,
+      "phase": "sanction",
+      "properties": {
+        "computed": {
+          "own": {
+            "1": {
+              "endowment": 20,
+              "mpcr": 0.4,
+              "balance": 0
+            },
+            "2": {
+              "endowment": 20,
+              "mpcr": 0.4,
+              "balance": 0
+            },
+            "3": {
+              "endowment": 20,
+              "mpcr": 0.4,
+              "balance": 0
+            },
+            "4": {
+              "endowment": 20,
+              "mpcr": 0.4,
+              "balance": 0
+            }
+          },
+          "contributions": {
+            "1": {
+              "contribution": 20,
+              "belief": null,
+              "submitted": true
+            },
+            "2": {
+              "contribution": 10,
+              "belief": null,
+              "submitted": true
+            },
+            "3": {
+              "contribution": 0,
+              "belief": null,
+              "submitted": true
+            },
+            "4": {
+              "contribution": 20,
+              "belief": null,
+              "submitted": true
+            }
+          }
+        },
+        "primitive": {
+          "endowment": 20,
+          "mpcr": 0.4,
+          "wholeTokens": true,
+          "elicitBeliefs": false,
+          "revealIds": false,
+          "sanctions": {
+            "cost": 1,
+            "effect": -3,
+            "budget": 5
+          }
+        }
+      },
+      "results": []
+    },
+    "after": {
+      "round": 1,
+      "phase": "sanction",
+      "properties": {
+        "computed": {
+          "own": {
+            "1": {
+              "endowment": 20,
+              "mpcr": 0.4,
+              "balance": 0
+            },
+            "2": {
+              "endowment": 20,
+              "mpcr": 0.4,
+              "balance": 0
+            },
+            "3": {
+              "endowment": 20,
+              "mpcr": 0.4,
+              "balance": 0
+            },
+            "4": {
+              "endowment": 20,
+              "mpcr": 0.4,
+              "balance": 0
+            }
+          },
+          "contributions": {
+            "1": {
+              "contribution": 20,
+              "belief": null,
+              "submitted": true
+            },
+            "2": {
+              "contribution": 10,
+              "belief": null,
+              "submitted": true
+            },
+            "3": {
+              "contribution": 0,
+              "belief": null,
+              "submitted": true
+            },
+            "4": {
+              "contribution": 20,
+              "belief": null,
+              "submitted": true
+            }
+          },
+          "sanctions": {
+            "1": [],
+            "2": [],
+            "3": [],
+            "4": [
+              {
+                "target": 3,
+                "points": 5
+              }
+            ]
+          }
+        },
+        "primitive": {
+          "endowment": 20,
+          "mpcr": 0.4,
+          "wholeTokens": true,
+          "elicitBeliefs": false,
+          "revealIds": false,
+          "sanctions": {
+            "cost": 1,
+            "effect": -3,
+            "budget": 5
+          }
+        }
+      },
+      "results": []
+    }
+  },
+  {
+    "round": 1,
+    "phase": "results",
+    "before": {
+      "round": 1,
+      "phase": "results",
+      "properties": {
+        "computed": {
+          "own": {
+            "1": {
+              "endowment": 20,
+              "mpcr": 0.4,
+              "balance": 0
+            },
+            "2": {
+              "endowment": 20,
+              "mpcr": 0.4,
+              "balance": 0
+            },
+            "3": {
+              "endowment": 20,
+              "mpcr": 0.4,
+              "balance": 0
+            },
+            "4": {
+              "endowment": 20,
+              "mpcr": 0.4,
+              "balance": 0
+            }
+          },
+          "contributions": {
+            "1": {
+              "contribution": 20,
+              "belief": null,
+              "submitted": true
+            },
+            "2": {
+              "contribution": 10,
+              "belief": null,
+              "submitted": true
+            },
+            "3": {
+              "contribution": 0,
+              "belief": null,
+              "submitted": true
+            },
+            "4": {
+              "contribution": 20,
+              "belief": null,
+              "submitted": true
+            }
+          },
+          "sanctions": {
+            "1": [],
+            "2": [],
+            "3": [],
+            "4": [
+              {
+                "target": 3,
+                "points": 5
+              }
+            ]
+          }
+        },
+        "primitive": {
+          "endowment": 20,
+          "mpcr": 0.4,
+          "wholeTokens": true,
+          "elicitBeliefs": false,
+          "revealIds": false,
+          "sanctions": {
+            "cost": 1,
+            "effect": -3,
+            "budget": 5
+          }
+        }
+      },
+      "results": []
+    },
+    "after": {
+      "round": 1,
+      "phase": "results",
+      "properties": {
+        "computed": {
+          "own": {
+            "1": {
+              "endowment": 20,
+              "mpcr": 0.4,
+              "balance": 0
+            },
+            "2": {
+              "endowment": 20,
+              "mpcr": 0.4,
+              "balance": 0
+            },
+            "3": {
+              "endowment": 20,
+              "mpcr": 0.4,
+              "balance": 0
+            },
+            "4": {
+              "endowment": 20,
+              "mpcr": 0.4,
+              "balance": 0
+            }
+          },
+          "contributions": {
+            "1": {
+              "contribution": 20,
+              "belief": null,
+              "submitted": true
+            },
+            "2": {
+              "contribution": 10,
+              "belief": null,
+              "submitted": true
+            },
+            "3": {
+              "contribution": 0,
+              "belief": null,
+              "submitted": true
+            },
+            "4": {
+              "contribution": 20,
+              "belief": null,
+              "submitted": true
+            }
+          },
+          "sanctions": {
+            "1": [],
+            "2": [],
+            "3": [],
+            "4": [
+              {
+                "target": 3,
+                "points": 5
+              }
+            ]
+          }
+        },
+        "primitive": {
+          "endowment": 20,
+          "mpcr": 0.4,
+          "wholeTokens": true,
+          "elicitBeliefs": false,
+          "revealIds": false,
+          "sanctions": {
+            "cost": 1,
+            "effect": -3,
+            "budget": 5
+          }
+        }
+      },
+      "results": [
+        {
+          "round": 1,
+          "settled": {
+            "groupTotal": 50,
+            "provided": true,
+            "efficiency": 1.125,
+            "players": {
+              "1": {
+                "endowment": 20,
+                "contribution": 20,
+                "belief": null,
+                "submitted": true,
+                "poolReturn": 20,
+                "refund": 0,
+                "pointsSent": 0,
+                "sanctionCost": 0,
+                "pointsReceived": 0,
+                "sanctionEffect": 0,
+                "payoff": 20,
+                "balance": 20
+              },
+              "2": {
+                "endowment": 20,
+                "contribution": 10,
+                "belief": null,
+                "submitted": true,
+                "poolReturn": 20,
+                "refund": 0,
+                "pointsSent": 0,
+                "sanctionCost": 0,
+                "pointsReceived": 0,
+                "sanctionEffect": 0,
+                "payoff": 30,
+                "balance": 30
+              },
+              "3": {
+                "endowment": 20,
+                "contribution": 0,
+                "belief": null,
+                "submitted": true,
+                "poolReturn": 20,
+                "refund": 0,
+                "pointsSent": 0,
+                "sanctionCost": 0,
+                "pointsReceived": 5,
+                "sanctionEffect": -15,
+                "payoff": 25,
+                "balance": 25
+              },
+              "4": {
+                "endowment": 20,
+                "contribution": 20,
+                "belief": null,
+                "submitted": true,
+                "poolReturn": 20,
+                "refund": 0,
+                "pointsSent": 5,
+                "sanctionCost": 5,
+                "pointsReceived": 0,
+                "sanctionEffect": 0,
+                "payoff": 15,
+                "balance": 15
+              }
+            },
+            "rows": {
+              "1": [
+                {
+                  "player": 1,
+                  "contribution": 20,
+                  "payoff": 20
+                },
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 15
+                },
+                {
+                  "player": null,
+                  "contribution": 10,
+                  "payoff": 30
+                },
+                {
+                  "player": null,
+                  "contribution": 0,
+                  "payoff": 25
+                }
+              ],
+              "2": [
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 20
+                },
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 15
+                },
+                {
+                  "player": 2,
+                  "contribution": 10,
+                  "payoff": 30
+                },
+                {
+                  "player": null,
+                  "contribution": 0,
+                  "payoff": 25
+                }
+              ],
+              "3": [
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 20
+                },
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 15
+                },
+                {
+                  "player": null,
+                  "contribution": 10,
+                  "payoff": 30
+                },
+                {
+                  "player": 3,
+                  "contribution": 0,
+                  "payoff": 25
+                }
+              ],
+              "4": [
+                {
+                  "player": 4,
+                  "contribution": 20,
+                  "payoff": 15
+                },
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 20
+                },
+                {
+                  "player": null,
+                  "contribution": 10,
+                  "payoff": 30
+                },
+                {
+                  "player": null,
+                  "contribution": 0,
+                  "payoff": 25
+                }
+              ]
+            }
+          }
+        }
+      ]
+    }
+  },
+  {
+    "round": 2,
+    "phase": "introduction",
+    "before": {
+      "round": 2,
+      "phase": "introduction",
+      "properties": {
+        "computed": {
+          "own": {
+            "1": {
+              "endowment": 20,
+              "mpcr": 0.4,
+              "balance": 20
+            },
+            "2": {
+              "endowment": 20,
+              "mpcr": 0.4,
+              "balance": 30
+            },
+            "3": {
+              "endowment": 20,
+              "mpcr": 0.4,
+              "balance": 25
+            },
+            "4": {
+              "endowment": 20,
+              "mpcr": 0.4,
+              "balance": 15
+            }
+          }
+        },
+        "primitive": {
+          "endowment": 20,
+          "mpcr": 0.4,
+          "wholeTokens": true,
+          "elicitBeliefs": false,
+          "revealIds": false,
+          "sanctions": {
+            "cost": 1,
+            "effect": -3,
+            "budget": 5
+          }
+        }
+      },
+      "results": [
+        {
+          "round": 1,
+          "settled": {
+            "groupTotal": 50,
+            "provided": true,
+            "efficiency": 1.125,
+            "players": {
+              "1": {
+                "endowment": 20,
+                "contribution": 20,
+                "belief": null,
+                "submitted": true,
+                "poolReturn": 20,
+                "refund": 0,
+                "pointsSent": 0,
+                "sanctionCost": 0,
+                "pointsReceived": 0,
+                "sanctionEffect": 0,
+                "payoff": 20,
+                "balance": 20
+              },
+              "2": {
+                "endowment": 20,
+                "contribution": 10,
+                "belief": null,
+                "submitted": true,
+                "poolReturn": 20,
+                "refund": 0,
+                "pointsSent": 0,
+                "sanctionCost": 0,
+                "pointsReceived": 0,
+                "sanctionEffect": 0,
+                "payoff": 30,
+                "balance": 30
+              },
+              "3": {
+                "endowment": 20,
+                "contribution": 0,
+                "belief": null,
+                "submitted": true,
+                "poolReturn": 20,
+                "refund": 0,
+                "pointsSent": 0,
+                "sanctionCost": 0,
+                "pointsReceived": 5,
+                "sanctionEffect": -15,
+                "payoff": 25,
+                "balance": 25
+              },
+              "4": {
+                "endowment": 20,
+                "contribution": 20,
+                "belief": null,
+                "submitted": true,
+                "poolReturn": 20,
+                "refund": 0,
+                "pointsSent": 5,
+                "sanctionCost": 5,
+                "pointsReceived": 0,
+                "sanctionEffect": 0,
+                "payoff": 15,
+                "balance": 15
+              }
+            },
+            "rows": {
+              "1": [
+                {
+                  "player": 1,
+                  "contribution": 20,
+                  "payoff": 20
+                },
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 15
+                },
+                {
+                  "player": null,
+                  "contribution": 10,
+                  "payoff": 30
+                },
+                {
+                  "player": null,
+                  "contribution": 0,
+                  "payoff": 25
+                }
+              ],
+              "2": [
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 20
+                },
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 15
+                },
+                {
+                  "player": 2,
+                  "contribution": 10,
+                  "payoff": 30
+                },
+                {
+                  "player": null,
+                  "contribution": 0,
+                  "payoff": 25
+                }
+              ],
+              "3": [
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 20
+                },
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 15
+                },
+                {
+                  "player": null,
+                  "contribution": 10,
+                  "payoff": 30
+                },
+                {
+                  "player": 3,
+                  "contribution": 0,
+                  "payoff": 25
+                }
+              ],
+              "4": [
+                {
+                  "player": 4,
+                  "contribution": 20,
+                  "payoff": 15
+                },
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 20
+                },
+                {
+                  "player": null,
+                  "contribution": 10,
+                  "payoff": 30
+                },
+                {
+                  "player": null,
+                  "contribution": 0,
+                  "payoff": 25
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "after": {
+      "round": 2,
+      "phase": "introduction",
+      "properties": {
+        "computed": {
+          "own": {
+            "1": {
+              "endowment": 20,
+              "mpcr": 0.4,
+              "balance": 20
+            },
+            "2": {
+              "endowment": 20,
+              "mpcr": 0.4,
+              "balance": 30
+            },
+            "3": {
+              "endowment": 20,
+              "mpcr": 0.4,
+              "balance": 25
+            },
+            "4": {
+              "endowment": 20,
+              "mpcr": 0.4,
+              "balance": 15
+            }
+          }
+        },
+        "primitive": {
+          "endowment": 20,
+          "mpcr": 0.4,
+          "wholeTokens": true,
+          "elicitBeliefs": false,
+          "revealIds": false,
+          "sanctions": {
+            "cost": 1,
+            "effect": -3,
+            "budget": 5
+          }
+        }
+      },
+      "results": [
+        {
+          "round": 1,
+          "settled": {
+            "groupTotal": 50,
+            "provided": true,
+            "efficiency": 1.125,
+            "players": {
+              "1": {
+                "endowment": 20,
+                "contribution": 20,
+                "belief": null,
+                "submitted": true,
+                "poolReturn": 20,
+                "refund": 0,
+                "pointsSent": 0,
+                "sanctionCost": 0,
+                "pointsReceived": 0,
+                "sanctionEffect": 0,
+                "payoff": 20,
+                "balance": 20
+              },
+              "2": {
+                "endowment": 20,
+                "contribution": 10,
+                "belief": null,
+                "submitted": true,
+                "poolReturn": 20,
+                "refund": 0,
+                "pointsSent": 0,
+                "sanctionCost": 0,
+                "pointsReceived": 0,
+                "sanctionEffect": 0,
+                "payoff": 30,
+                "balance": 30
+              },
+              "3": {
+                "endowment": 20,
+                "contribution": 0,
+                "belief": null,
+                "submitted": true,
+                "poolReturn": 20,
+                "refund": 0,
+                "pointsSent": 0,
+                "sanctionCost": 0,
+                "pointsReceived": 5,
+                "sanctionEffect": -15,
+                "payoff": 25,
+                "balance": 25
+              },
+              "4": {
+                "endowment": 20,
+                "contribution": 20,
+                "belief": null,
+                "submitted": true,
+                "poolReturn": 20,
+                "refund": 0,
+                "pointsSent": 5,
+                "sanctionCost": 5,
+                "pointsReceived": 0,
+                "sanctionEffect": 0,
+                "payoff": 15,
+                "balance": 15
+              }
+            },
+            "rows": {
+              "1": [
+                {
+                  "player": 1,
+                  "contribution": 20,
+                  "payoff": 20
+                },
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 15
+                },
+                {
+                  "player": null,
+                  "contribution": 10,
+                  "payoff": 30
+                },
+                {
+                  "player": null,
+                  "contribution": 0,
+                  "payoff": 25
+                }
+              ],
+              "2": [
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 20
+                },
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 15
+                },
+                {
+                  "player": 2,
+                  "contribution": 10,
+                  "payoff": 30
+                },
+                {
+                  "player": null,
+                  "contribution": 0,
+                  "payoff": 25
+                }
+              ],
+              "3": [
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 20
+                },
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 15
+                },
+                {
+                  "player": null,
+                  "contribution": 10,
+                  "payoff": 30
+                },
+                {
+                  "player": 3,
+                  "contribution": 0,
+                  "payoff": 25
+                }
+              ],
+              "4": [
+                {
+                  "player": 4,
+                  "contribution": 20,
+                  "payoff": 15
+                },
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 20
+                },
+                {
+                  "player": null,
+                  "contribution": 10,
+                  "payoff": 30
+                },
+                {
+                  "player": null,
+                  "contribution": 0,
+                  "payoff": 25
+                }
+              ]
+            }
+          }
+        }
+      ]
+    }
+  },
+  {
+    "round": 2,
+    "phase": "contribution",
+    "before": {
+      "round": 2,
+      "phase": "contribution",
+      "properties": {
+        "computed": {
+          "own": {
+            "1": {
+              "endowment": 20,
+              "mpcr": 0.4,
+              "balance": 20
+            },
+            "2": {
+              "endowment": 20,
+              "mpcr": 0.4,
+              "balance": 30
+            },
+            "3": {
+              "endowment": 20,
+              "mpcr": 0.4,
+              "balance": 25
+            },
+            "4": {
+              "endowment": 20,
+              "mpcr": 0.4,
+              "balance": 15
+            }
+          }
+        },
+        "primitive": {
+          "endowment": 20,
+          "mpcr": 0.4,
+          "wholeTokens": true,
+          "elicitBeliefs": false,
+          "revealIds": false,
+          "sanctions": {
+            "cost": 1,
+            "effect": -3,
+            "budget": 5
+          }
+        }
+      },
+      "results": [
+        {
+          "round": 1,
+          "settled": {
+            "groupTotal": 50,
+            "provided": true,
+            "efficiency": 1.125,
+            "players": {
+              "1": {
+                "endowment": 20,
+                "contribution": 20,
+                "belief": null,
+                "submitted": true,
+                "poolReturn": 20,
+                "refund": 0,
+                "pointsSent": 0,
+                "sanctionCost": 0,
+                "pointsReceived": 0,
+                "sanctionEffect": 0,
+                "payoff": 20,
+                "balance": 20
+              },
+              "2": {
+                "endowment": 20,
+                "contribution": 10,
+                "belief": null,
+                "submitted": true,
+                "poolReturn": 20,
+                "refund": 0,
+                "pointsSent": 0,
+                "sanctionCost": 0,
+                "pointsReceived": 0,
+                "sanctionEffect": 0,
+                "payoff": 30,
+                "balance": 30
+              },
+              "3": {
+                "endowment": 20,
+                "contribution": 0,
+                "belief": null,
+                "submitted": true,
+                "poolReturn": 20,
+                "refund": 0,
+                "pointsSent": 0,
+                "sanctionCost": 0,
+                "pointsReceived": 5,
+                "sanctionEffect": -15,
+                "payoff": 25,
+                "balance": 25
+              },
+              "4": {
+                "endowment": 20,
+                "contribution": 20,
+                "belief": null,
+                "submitted": true,
+                "poolReturn": 20,
+                "refund": 0,
+                "pointsSent": 5,
+                "sanctionCost": 5,
+                "pointsReceived": 0,
+                "sanctionEffect": 0,
+                "payoff": 15,
+                "balance": 15
+              }
+            },
+            "rows": {
+              "1": [
+                {
+                  "player": 1,
+                  "contribution": 20,
+                  "payoff": 20
+                },
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 15
+                },
+                {
+                  "player": null,
+                  "contribution": 10,
+                  "payoff": 30
+                },
+                {
+                  "player": null,
+                  "contribution": 0,
+                  "payoff": 25
+                }
+              ],
+              "2": [
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 20
+                },
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 15
+                },
+                {
+                  "player": 2,
+                  "contribution": 10,
+                  "payoff": 30
+                },
+                {
+                  "player": null,
+                  "contribution": 0,
+                  "payoff": 25
+                }
+              ],
+              "3": [
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 20
+                },
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 15
+                },
+                {
+                  "player": null,
+                  "contribution": 10,
+                  "payoff": 30
+                },
+                {
+                  "player": 3,
+                  "contribution": 0,
+                  "payoff": 25
+                }
+              ],
+              "4": [
+                {
+                  "player": 4,
+                  "contribution": 20,
+                  "payoff": 15
+                },
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 20
+                },
+                {
+                  "player": null,
+                  "contribution": 10,
+                  "payoff": 30
+                },
+                {
+                  "player": null,
+                  "contribution": 0,
+                  "payoff": 25
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "after": {
+      "round": 2,
+      "phase": "contribution",
+      "properties": {
+        "computed": {
+          "own": {
+            "1": {
+              "endowment": 20,
+              "mpcr": 0.4,
+              "balance": 20
+            },
+            "2": {
+              "endowment": 20,
+              "mpcr": 0.4,
+              "balance": 30
+            },
+            "3": {
+              "endowment": 20,
+              "mpcr": 0.4,
+              "balance": 25
+            },
+            "4": {
+              "endowment": 20,
+              "mpcr": 0.4,
+              "balance": 15
+            }
+          },
+          "contributions": {
+            "1": {
+              "contribution": 20,
+              "belief": null,
+              "submitted": true
+            },
+            "2": {
+              "contribution": 13,
+              "belief": null,
+              "submitted": true
+            },
+            "3": {
+              "contribution": 0,
+              "belief": null,
+              "submitted": true
+            },
+            "4": {
+              "contribution": 20,
+              "belief": null,
+              "submitted": true
+            }
+          }
+        },
+        "primitive": {
+          "endowment": 20,
+          "mpcr": 0.4,
+          "wholeTokens": true,
+          "elicitBeliefs": false,
+          "revealIds": false,
+          "sanctions": {
+            "cost": 1,
+            "effect": -3,
+            "budget": 5
+          }
+        }
+      },
+      "results": [
+        {
+          "round": 1,
+          "settled": {
+            "groupTotal": 50,
+            "provided": true,
+            "efficiency": 1.125,
+            "players": {
+              "1": {
+                "endowment": 20,
+                "contribution": 20,
+                "belief": null,
+                "submitted": true,
+                "poolReturn": 20,
+                "refund": 0,
+                "pointsSent": 0,
+                "sanctionCost": 0,
+                "pointsReceived": 0,
+                "sanctionEffect": 0,
+                "payoff": 20,
+                "balance": 20
+              },
+              "2": {
+                "endowment": 20,
+                "contribution": 10,
+                "belief": null,
+                "submitted": true,
+                "poolReturn": 20,
+                "refund": 0,
+                "pointsSent": 0,
+                "sanctionCost": 0,
+                "pointsReceived": 0,
+                "sanctionEffect": 0,
+                "payoff": 30,
+                "balance": 30
+              },
+              "3": {
+                "endowment": 20,
+                "contribution": 0,
+                "belief": null,
+                "submitted": true,
+                "poolReturn": 20,
+                "refund": 0,
+                "pointsSent": 0,
+                "sanctionCost": 0,
+                "pointsReceived": 5,
+                "sanctionEffect": -15,
+                "payoff": 25,
+                "balance": 25
+              },
+              "4": {
+                "endowment": 20,
+                "contribution": 20,
+                "belief": null,
+                "submitted": true,
+                "poolReturn": 20,
+                "refund": 0,
+                "pointsSent": 5,
+                "sanctionCost": 5,
+                "pointsReceived": 0,
+                "sanctionEffect": 0,
+                "payoff": 15,
+                "balance": 15
+              }
+            },
+            "rows": {
+              "1": [
+                {
+                  "player": 1,
+                  "contribution": 20,
+                  "payoff": 20
+                },
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 15
+                },
+                {
+                  "player": null,
+                  "contribution": 10,
+                  "payoff": 30
+                },
+                {
+                  "player": null,
+                  "contribution": 0,
+                  "payoff": 25
+                }
+              ],
+              "2": [
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 20
+                },
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 15
+                },
+                {
+                  "player": 2,
+                  "contribution": 10,
+                  "payoff": 30
+                },
+                {
+                  "player": null,
+                  "contribution": 0,
+                  "payoff": 25
+                }
+              ],
+              "3": [
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 20
+                },
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 15
+                },
+                {
+                  "player": null,
+                  "contribution": 10,
+                  "payoff": 30
+                },
+                {
+                  "player": 3,
+                  "contribution": 0,
+                  "payoff": 25
+                }
+              ],
+              "4": [
+                {
+                  "player": 4,
+                  "contribution": 20,
+                  "payoff": 15
+                },
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 20
+                },
+                {
+                  "player": null,
+                  "contribution": 10,
+                  "payoff": 30
+                },
+                {
+                  "player": null,
+                  "contribution": 0,
+                  "payoff": 25
+                }
+              ]
+            }
+          }
+        }
+      ]
+    }
+  },
+  {
+    "round": 2,
+    "phase": "sanction",
+    "before": {
+      "round": 2,
+      "phase": "sanction",
+      "properties": {
+        "computed": {
+          "own": {
+            "1": {
+              "endowment": 20,
+              "mpcr": 0.4,
+              "balance": 20
+            },
+            "2": {
+              "endowment": 20,
+              "mpcr": 0.4,
+              "balance": 30
+            },
+            "3": {
+              "endowment": 20,
+              "mpcr": 0.4,
+              "balance": 25
+            },
+            "4": {
+              "endowment": 20,
+              "mpcr": 0.4,
+              "balance": 15
+            }
+          },
+          "contributions": {
+            "1": {
+              "contribution": 20,
+              "belief": null,
+              "submitted": true
+            },
+            "2": {
+              "contribution": 13,
+              "belief": null,
+              "submitted": true
+            },
+            "3": {
+              "contribution": 0,
+              "belief": null,
+              "submitted": true
+            },
+            "4": {
+              "contribution": 20,
+              "belief": null,
+              "submitted": true
+            }
+          }
+        },
+        "primitive": {
+          "endowment": 20,
+          "mpcr": 0.4,
+          "wholeTokens": true,
+          "elicitBeliefs": false,
+          "revealIds": false,
+          "sanctions": {
+            "cost": 1,
+            "effect": -3,
+            "budget": 5
+          }
+        }
+      },
+      "results": [
+        {
+          "round": 1,
+          "settled": {
+            "groupTotal": 50,
+            "provided": true,
+            "efficiency": 1.125,
+            "players": {
+              "1": {
+                "endowment": 20,
+                "contribution": 20,
+                "belief": null,
+                "submitted": true,
+                "poolReturn": 20,
+                "refund": 0,
+                "pointsSent": 0,
+                "sanctionCost": 0,
+                "pointsReceived": 0,
+                "sanctionEffect": 0,
+                "payoff": 20,
+                "balance": 20
+              },
+              "2": {
+                "endowment": 20,
+                "contribution": 10,
+                "belief": null,
+                "submitted": true,
+                "poolReturn": 20,
+                "refund": 0,
+                "pointsSent": 0,
+                "sanctionCost": 0,
+                "pointsReceived": 0,
+                "sanctionEffect": 0,
+                "payoff": 30,
+                "balance": 30
+              },
+              "3": {
+                "endowment": 20,
+                "contribution": 0,
+                "belief": null,
+                "submitted": true,
+                "poolReturn": 20,
+                "refund": 0,
+                "pointsSent": 0,
+                "sanctionCost": 0,
+                "pointsReceived": 5,
+                "sanctionEffect": -15,
+                "payoff": 25,
+                "balance": 25
+              },
+              "4": {
+                "endowment": 20,
+                "contribution": 20,
+                "belief": null,
+                "submitted": true,
+                "poolReturn": 20,
+                "refund": 0,
+                "pointsSent": 5,
+                "sanctionCost": 5,
+                "pointsReceived": 0,
+                "sanctionEffect": 0,
+                "payoff": 15,
+                "balance": 15
+              }
+            },
+            "rows": {
+              "1": [
+                {
+                  "player": 1,
+                  "contribution": 20,
+                  "payoff": 20
+                },
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 15
+                },
+                {
+                  "player": null,
+                  "contribution": 10,
+                  "payoff": 30
+                },
+                {
+                  "player": null,
+                  "contribution": 0,
+                  "payoff": 25
+                }
+              ],
+              "2": [
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 20
+                },
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 15
+                },
+                {
+                  "player": 2,
+                  "contribution": 10,
+                  "payoff": 30
+                },
+                {
+                  "player": null,
+                  "contribution": 0,
+                  "payoff": 25
+                }
+              ],
+              "3": [
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 20
+                },
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 15
+                },
+                {
+                  "player": null,
+                  "contribution": 10,
+                  "payoff": 30
+                },
+                {
+                  "player": 3,
+                  "contribution": 0,
+                  "payoff": 25
+                }
+              ],
+              "4": [
+                {
+                  "player": 4,
+                  "contribution": 20,
+                  "payoff": 15
+                },
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 20
+                },
+                {
+                  "player": null,
+                  "contribution": 10,
+                  "payoff": 30
+                },
+                {
+                  "player": null,
+                  "contribution": 0,
+                  "payoff": 25
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "after": {
+      "round": 2,
+      "phase": "sanction",
+      "properties": {
+        "computed": {
+          "own": {
+            "1": {
+              "endowment": 20,
+              "mpcr": 0.4,
+              "balance": 20
+            },
+            "2": {
+              "endowment": 20,
+              "mpcr": 0.4,
+              "balance": 30
+            },
+            "3": {
+              "endowment": 20,
+              "mpcr": 0.4,
+              "balance": 25
+            },
+            "4": {
+              "endowment": 20,
+              "mpcr": 0.4,
+              "balance": 15
+            }
+          },
+          "contributions": {
+            "1": {
+              "contribution": 20,
+              "belief": null,
+              "submitted": true
+            },
+            "2": {
+              "contribution": 13,
+              "belief": null,
+              "submitted": true
+            },
+            "3": {
+              "contribution": 0,
+              "belief": null,
+              "submitted": true
+            },
+            "4": {
+              "contribution": 20,
+              "belief": null,
+              "submitted": true
+            }
+          },
+          "sanctions": {
+            "1": [],
+            "2": [],
+            "3": [],
+            "4": [
+              {
+                "target": 3,
+                "points": 5
+              }
+            ]
+          }
+        },
+        "primitive": {
+          "endowment": 20,
+          "mpcr": 0.4,
+          "wholeTokens": true,
+          "elicitBeliefs": false,
+          "revealIds": false,
+          "sanctions": {
+            "cost": 1,
+            "effect": -3,
+            "budget": 5
+          }
+        }
+      },
+      "results": [
+        {
+          "round": 1,
+          "settled": {
+            "groupTotal": 50,
+            "provided": true,
+            "efficiency": 1.125,
+            "players": {
+              "1": {
+                "endowment": 20,
+                "contribution": 20,
+                "belief": null,
+                "submitted": true,
+                "poolReturn": 20,
+                "refund": 0,
+                "pointsSent": 0,
+                "sanctionCost": 0,
+                "pointsReceived": 0,
+                "sanctionEffect": 0,
+                "payoff": 20,
+                "balance": 20
+              },
+              "2": {
+                "endowment": 20,
+                "contribution": 10,
+                "belief": null,
+                "submitted": true,
+                "poolReturn": 20,
+                "refund": 0,
+                "pointsSent": 0,
+                "sanctionCost": 0,
+                "pointsReceived": 0,
+                "sanctionEffect": 0,
+                "payoff": 30,
+                "balance": 30
+              },
+              "3": {
+                "endowment": 20,
+                "contribution": 0,
+                "belief": null,
+                "submitted": true,
+                "poolReturn": 20,
+                "refund": 0,
+                "pointsSent": 0,
+                "sanctionCost": 0,
+                "pointsReceived": 5,
+                "sanctionEffect": -15,
+                "payoff": 25,
+                "balance": 25
+              },
+              "4": {
+                "endowment": 20,
+                "contribution": 20,
+                "belief": null,
+                "submitted": true,
+                "poolReturn": 20,
+                "refund": 0,
+                "pointsSent": 5,
+                "sanctionCost": 5,
+                "pointsReceived": 0,
+                "sanctionEffect": 0,
+                "payoff": 15,
+                "balance": 15
+              }
+            },
+            "rows": {
+              "1": [
+                {
+                  "player": 1,
+                  "contribution": 20,
+                  "payoff": 20
+                },
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 15
+                },
+                {
+                  "player": null,
+                  "contribution": 10,
+                  "payoff": 30
+                },
+                {
+                  "player": null,
+                  "contribution": 0,
+                  "payoff": 25
+                }
+              ],
+              "2": [
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 20
+                },
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 15
+                },
+                {
+                  "player": 2,
+                  "contribution": 10,
+                  "payoff": 30
+                },
+                {
+                  "player": null,
+                  "contribution": 0,
+                  "payoff": 25
+                }
+              ],
+              "3": [
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 20
+                },
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 15
+                },
+                {
+                  "player": null,
+                  "contribution": 10,
+                  "payoff": 30
+                },
+                {
+                  "player": 3,
+                  "contribution": 0,
+                  "payoff": 25
+                }
+              ],
+              "4": [
+                {
+                  "player": 4,
+                  "contribution": 20,
+                  "payoff": 15
+                },
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 20
+                },
+                {
+                  "player": null,
+                  "contribution": 10,
+                  "payoff": 30
+                },
+                {
+                  "player": null,
+                  "contribution": 0,
+                  "payoff": 25
+                }
+              ]
+            }
+          }
+        }
+      ]
+    }
+  },
+  {
+    "round": 2,
+    "phase": "results",
+    "before": {
+      "round": 2,
+      "phase": "results",
+      "properties": {
+        "computed": {
+          "own": {
+            "1": {
+              "endowment": 20,
+              "mpcr": 0.4,
+              "balance": 20
+            },
+            "2": {
+              "endowment": 20,
+              "mpcr": 0.4,
+              "balance": 30
+            },
+            "3": {
+              "endowment": 20,
+              "mpcr": 0.4,
+              "balance": 25
+            },
+            "4": {
+              "endowment": 20,
+              "mpcr": 0.4,
+              "balance": 15
+            }
+          },
+          "contributions": {
+            "1": {
+              "contribution": 20,
+              "belief": null,
+              "submitted": true
+            },
+            "2": {
+              "contribution": 13,
+              "belief": null,
+              "submitted": true
+            },
+            "3": {
+              "contribution": 0,
+              "belief": null,
+              "submitted": true
+            },
+            "4": {
+              "contribution": 20,
+              "belief": null,
+              "submitted": true
+            }
+          },
+          "sanctions": {
+            "1": [],
+            "2": [],
+            "3": [],
+            "4": [
+              {
+                "target": 3,
+                "points": 5
+              }
+            ]
+          }
+        },
+        "primitive": {
+          "endowment": 20,
+          "mpcr": 0.4,
+          "wholeTokens": true,
+          "elicitBeliefs": false,
+          "revealIds": false,
+          "sanctions": {
+            "cost": 1,
+            "effect": -3,
+            "budget": 5
+          }
+        }
+      },
+      "results": [
+        {
+          "round": 1,
+          "settled": {
+            "groupTotal": 50,
+            "provided": true,
+            "efficiency": 1.125,
+            "players": {
+              "1": {
+                "endowment": 20,
+                "contribution": 20,
+                "belief": null,
+                "submitted": true,
+                "poolReturn": 20,
+                "refund": 0,
+                "pointsSent": 0,
+                "sanctionCost": 0,
+                "pointsReceived": 0,
+                "sanctionEffect": 0,
+                "payoff": 20,
+                "balance": 20
+              },
+              "2": {
+                "endowment": 20,
+                "contribution": 10,
+                "belief": null,
+                "submitted": true,
+                "poolReturn": 20,
+                "refund": 0,
+                "pointsSent": 0,
+                "sanctionCost": 0,
+                "pointsReceived": 0,
+                "sanctionEffect": 0,
+                "payoff": 30,
+                "balance": 30
+              },
+              "3": {
+                "endowment": 20,
+                "contribution": 0,
+                "belief": null,
+                "submitted": true,
+                "poolReturn": 20,
+                "refund": 0,
+                "pointsSent": 0,
+                "sanctionCost": 0,
+                "pointsReceived": 5,
+                "sanctionEffect": -15,
+                "payoff": 25,
+                "balance": 25
+              },
+              "4": {
+                "endowment": 20,
+                "contribution": 20,
+                "belief": null,
+                "submitted": true,
+                "poolReturn": 20,
+                "refund": 0,
+                "pointsSent": 5,
+                "sanctionCost": 5,
+                "pointsReceived": 0,
+                "sanctionEffect": 0,
+                "payoff": 15,
+                "balance": 15
+              }
+            },
+            "rows": {
+              "1": [
+                {
+                  "player": 1,
+                  "contribution": 20,
+                  "payoff": 20
+                },
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 15
+                },
+                {
+                  "player": null,
+                  "contribution": 10,
+                  "payoff": 30
+                },
+                {
+                  "player": null,
+                  "contribution": 0,
+                  "payoff": 25
+                }
+              ],
+              "2": [
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 20
+                },
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 15
+                },
+                {
+                  "player": 2,
+                  "contribution": 10,
+                  "payoff": 30
+                },
+                {
+                  "player": null,
+                  "contribution": 0,
+                  "payoff": 25
+                }
+              ],
+              "3": [
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 20
+                },
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 15
+                },
+                {
+                  "player": null,
+                  "contribution": 10,
+                  "payoff": 30
+                },
+                {
+                  "player": 3,
+                  "contribution": 0,
+                  "payoff": 25
+                }
+              ],
+              "4": [
+                {
+                  "player": 4,
+                  "contribution": 20,
+                  "payoff": 15
+                },
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 20
+                },
+                {
+                  "player": null,
+                  "contribution": 10,
+                  "payoff": 30
+                },
+                {
+                  "player": null,
+                  "contribution": 0,
+                  "payoff": 25
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "after": {
+      "round": 2,
+      "phase": "results",
+      "properties": {
+        "computed": {
+          "own": {
+            "1": {
+              "endowment": 20,
+              "mpcr": 0.4,
+              "balance": 20
+            },
+            "2": {
+              "endowment": 20,
+              "mpcr": 0.4,
+              "balance": 30
+            },
+            "3": {
+              "endowment": 20,
+              "mpcr": 0.4,
+              "balance": 25
+            },
+            "4": {
+              "endowment": 20,
+              "mpcr": 0.4,
+              "balance": 15
+            }
+          },
+          "contributions": {
+            "1": {
+              "contribution": 20,
+              "belief": null,
+              "submitted": true
+            },
+            "2": {
+              "contribution": 13,
+              "belief": null,
+              "submitted": true
+            },
+            "3": {
+              "contribution": 0,
+              "belief": null,
+              "submitted": true
+            },
+            "4": {
+              "contribution": 20,
+              "belief": null,
+              "submitted": true
+            }
+          },
+          "sanctions": {
+            "1": [],
+            "2": [],
+            "3": [],
+            "4": [
+              {
+                "target": 3,
+                "points": 5
+              }
+            ]
+          }
+        },
+        "primitive": {
+          "endowment": 20,
+          "mpcr": 0.4,
+          "wholeTokens": true,
+          "elicitBeliefs": false,
+          "revealIds": false,
+          "sanctions": {
+            "cost": 1,
+            "effect": -3,
+            "budget": 5
+          }
+        }
+      },
+      "results": [
+        {
+          "round": 1,
+          "settled": {
+            "groupTotal": 50,
+            "provided": true,
+            "efficiency": 1.125,
+            "players": {
+              "1": {
+                "endowment": 20,
+                "contribution": 20,
+                "belief": null,
+                "submitted": true,
+                "poolReturn": 20,
+                "refund": 0,
+                "pointsSent": 0,
+                "sanctionCost": 0,
+                "pointsReceived": 0,
+                "sanctionEffect": 0,
+                "payoff": 20,
+                "balance": 20
+              },
+              "2": {
+                "endowment": 20,
+                "contribution": 10,
+                "belief": null,
+                "submitted": true,
+                "poolReturn": 20,
+                "refund": 0,
+                "pointsSent": 0,
+                "sanctionCost": 0,
+                "pointsReceived": 0,
+                "sanctionEffect": 0,
+                "payoff": 30,
+                "balance": 30
+              },
+              "3": {
+                "endowment": 20,
+                "contribution": 0,
+                "belief": null,
+                "submitted": true,
+                "poolReturn": 20,
+                "refund": 0,
+                "pointsSent": 0,
+                "sanctionCost": 0,
+                "pointsReceived": 5,
+                "sanctionEffect": -15,
+                "payoff": 25,
+                "balance": 25
+              },
+              "4": {
+                "endowment": 20,
+                "contribution": 20,
+                "belief": null,
+                "submitted": true,
+                "poolReturn": 20,
+                "refund": 0,
+                "pointsSent": 5,
+                "sanctionCost": 5,
+                "pointsReceived": 0,
+                "sanctionEffect": 0,
+                "payoff": 15,
+                "balance": 15
+              }
+            },
+            "rows": {
+              "1": [
+                {
+                  "player": 1,
+                  "contribution": 20,
+                  "payoff": 20
+                },
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 15
+                },
+                {
+                  "player": null,
+                  "contribution": 10,
+                  "payoff": 30
+                },
+                {
+                  "player": null,
+                  "contribution": 0,
+                  "payoff": 25
+                }
+              ],
+              "2": [
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 20
+                },
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 15
+                },
+                {
+                  "player": 2,
+                  "contribution": 10,
+                  "payoff": 30
+                },
+                {
+                  "player": null,
+                  "contribution": 0,
+                  "payoff": 25
+                }
+              ],
+              "3": [
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 20
+                },
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 15
+                },
+                {
+                  "player": null,
+                  "contribution": 10,
+                  "payoff": 30
+                },
+                {
+                  "player": 3,
+                  "contribution": 0,
+                  "payoff": 25
+                }
+              ],
+              "4": [
+                {
+                  "player": 4,
+                  "contribution": 20,
+                  "payoff": 15
+                },
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 20
+                },
+                {
+                  "player": null,
+                  "contribution": 10,
+                  "payoff": 30
+                },
+                {
+                  "player": null,
+                  "contribution": 0,
+                  "payoff": 25
+                }
+              ]
+            }
+          }
+        },
+        {
+          "round": 2,
+          "settled": {
+            "groupTotal": 53,
+            "provided": true,
+            "efficiency": 1.1475,
+            "players": {
+              "1": {
+                "endowment": 20,
+                "contribution": 20,
+                "belief": null,
+                "submitted": true,
+                "poolReturn": 21.2,
+                "refund": 0,
+                "pointsSent": 0,
+                "sanctionCost": 0,
+                "pointsReceived": 0,
+                "sanctionEffect": 0,
+                "payoff": 21.2,
+                "balance": 41.2
+              },
+              "2": {
+                "endowment": 20,
+                "contribution": 13,
+                "belief": null,
+                "submitted": true,
+                "poolReturn": 21.2,
+                "refund": 0,
+                "pointsSent": 0,
+                "sanctionCost": 0,
+                "pointsReceived": 0,
+                "sanctionEffect": 0,
+                "payoff": 28.2,
+                "balance": 58.2
+              },
+              "3": {
+                "endowment": 20,
+                "contribution": 0,
+                "belief": null,
+                "submitted": true,
+                "poolReturn": 21.2,
+                "refund": 0,
+                "pointsSent": 0,
+                "sanctionCost": 0,
+                "pointsReceived": 5,
+                "sanctionEffect": -15,
+                "payoff": 26.2,
+                "balance": 51.2
+              },
+              "4": {
+                "endowment": 20,
+                "contribution": 20,
+                "belief": null,
+                "submitted": true,
+                "poolReturn": 21.2,
+                "refund": 0,
+                "pointsSent": 5,
+                "sanctionCost": 5,
+                "pointsReceived": 0,
+                "sanctionEffect": 0,
+                "payoff": 16.2,
+                "balance": 31.2
+              }
+            },
+            "rows": {
+              "1": [
+                {
+                  "player": 1,
+                  "contribution": 20,
+                  "payoff": 21.2
+                },
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 16.2
+                },
+                {
+                  "player": null,
+                  "contribution": 13,
+                  "payoff": 28.2
+                },
+                {
+                  "player": null,
+                  "contribution": 0,
+                  "payoff": 26.2
+                }
+              ],
+              "2": [
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 21.2
+                },
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 16.2
+                },
+                {
+                  "player": 2,
+                  "contribution": 13,
+                  "payoff": 28.2
+                },
+                {
+                  "player": null,
+                  "contribution": 0,
+                  "payoff": 26.2
+                }
+              ],
+              "3": [
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 21.2
+                },
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 16.2
+                },
+                {
+                  "player": null,
+                  "contribution": 13,
+                  "payoff": 28.2
+                },
+                {
+                  "player": 3,
+                  "contribution": 0,
+                  "payoff": 26.2
+                }
+              ],
+              "4": [
+                {
+                  "player": 4,
+                  "contribution": 20,
+                  "payoff": 16.2
+                },
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 21.2
+                },
+                {
+                  "player": null,
+                  "contribution": 13,
+                  "payoff": 28.2
+                },
+                {
+                  "player": null,
+                  "contribution": 0,
+                  "payoff": 26.2
+                }
+              ]
+            }
+          }
+        }
+      ]
+    }
+  },
+  {
+    "round": 3,
+    "phase": "introduction",
+    "before": {
+      "round": 3,
+      "phase": "introduction",
+      "properties": {
+        "computed": {
+          "own": {
+            "1": {
+              "endowment": 20,
+              "mpcr": 0.4,
+              "balance": 41.2
+            },
+            "2": {
+              "endowment": 20,
+              "mpcr": 0.4,
+              "balance": 58.2
+            },
+            "3": {
+              "endowment": 20,
+              "mpcr": 0.4,
+              "balance": 51.2
+            },
+            "4": {
+              "endowment": 20,
+              "mpcr": 0.4,
+              "balance": 31.2
+            }
+          }
+        },
+        "primitive": {
+          "endowment": 20,
+          "mpcr": 0.4,
+          "wholeTokens": true,
+          "elicitBeliefs": false,
+          "revealIds": false,
+          "sanctions": {
+            "cost": 1,
+            "effect": -3,
+            "budget": 5
+          }
+        }
+      },
+      "results": [
+        {
+          "round": 1,
+          "settled": {
+            "groupTotal": 50,
+            "provided": true,
+            "efficiency": 1.125,
+            "players": {
+              "1": {
+                "endowment": 20,
+                "contribution": 20,
+                "belief": null,
+                "submitted": true,
+                "poolReturn": 20,
+                "refund": 0,
+                "pointsSent": 0,
+                "sanctionCost": 0,
+                "pointsReceived": 0,
+                "sanctionEffect": 0,
+                "payoff": 20,
+                "balance": 20
+              },
+              "2": {
+                "endowment": 20,
+                "contribution": 10,
+                "belief": null,
+                "submitted": true,
+                "poolReturn": 20,
+                "refund": 0,
+                "pointsSent": 0,
+                "sanctionCost": 0,
+                "pointsReceived": 0,
+                "sanctionEffect": 0,
+                "payoff": 30,
+                "balance": 30
+              },
+              "3": {
+                "endowment": 20,
+                "contribution": 0,
+                "belief": null,
+                "submitted": true,
+                "poolReturn": 20,
+                "refund": 0,
+                "pointsSent": 0,
+                "sanctionCost": 0,
+                "pointsReceived": 5,
+                "sanctionEffect": -15,
+                "payoff": 25,
+                "balance": 25
+              },
+              "4": {
+                "endowment": 20,
+                "contribution": 20,
+                "belief": null,
+                "submitted": true,
+                "poolReturn": 20,
+                "refund": 0,
+                "pointsSent": 5,
+                "sanctionCost": 5,
+                "pointsReceived": 0,
+                "sanctionEffect": 0,
+                "payoff": 15,
+                "balance": 15
+              }
+            },
+            "rows": {
+              "1": [
+                {
+                  "player": 1,
+                  "contribution": 20,
+                  "payoff": 20
+                },
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 15
+                },
+                {
+                  "player": null,
+                  "contribution": 10,
+                  "payoff": 30
+                },
+                {
+                  "player": null,
+                  "contribution": 0,
+                  "payoff": 25
+                }
+              ],
+              "2": [
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 20
+                },
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 15
+                },
+                {
+                  "player": 2,
+                  "contribution": 10,
+                  "payoff": 30
+                },
+                {
+                  "player": null,
+                  "contribution": 0,
+                  "payoff": 25
+                }
+              ],
+              "3": [
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 20
+                },
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 15
+                },
+                {
+                  "player": null,
+                  "contribution": 10,
+                  "payoff": 30
+                },
+                {
+                  "player": 3,
+                  "contribution": 0,
+                  "payoff": 25
+                }
+              ],
+              "4": [
+                {
+                  "player": 4,
+                  "contribution": 20,
+                  "payoff": 15
+                },
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 20
+                },
+                {
+                  "player": null,
+                  "contribution": 10,
+                  "payoff": 30
+                },
+                {
+                  "player": null,
+                  "contribution": 0,
+                  "payoff": 25
+                }
+              ]
+            }
+          }
+        },
+        {
+          "round": 2,
+          "settled": {
+            "groupTotal": 53,
+            "provided": true,
+            "efficiency": 1.1475,
+            "players": {
+              "1": {
+                "endowment": 20,
+                "contribution": 20,
+                "belief": null,
+                "submitted": true,
+                "poolReturn": 21.2,
+                "refund": 0,
+                "pointsSent": 0,
+                "sanctionCost": 0,
+                "pointsReceived": 0,
+                "sanctionEffect": 0,
+                "payoff": 21.2,
+                "balance": 41.2
+              },
+              "2": {
+                "endowment": 20,
+                "contribution": 13,
+                "belief": null,
+                "submitted": true,
+                "poolReturn": 21.2,
+                "refund": 0,
+                "pointsSent": 0,
+                "sanctionCost": 0,
+                "pointsReceived": 0,
+                "sanctionEffect": 0,
+                "payoff": 28.2,
+                "balance": 58.2
+              },
+              "3": {
+                "endowment": 20,
+                "contribution": 0,
+                "belief": null,
+                "submitted": true,
+                "poolReturn": 21.2,
+                "refund": 0,
+                "pointsSent": 0,
+                "sanctionCost": 0,
+                "pointsReceived": 5,
+                "sanctionEffect": -15,
+                "payoff": 26.2,
+                "balance": 51.2
+              },
+              "4": {
+                "endowment": 20,
+                "contribution": 20,
+                "belief": null,
+                "submitted": true,
+                "poolReturn": 21.2,
+                "refund": 0,
+                "pointsSent": 5,
+                "sanctionCost": 5,
+                "pointsReceived": 0,
+                "sanctionEffect": 0,
+                "payoff": 16.2,
+                "balance": 31.2
+              }
+            },
+            "rows": {
+              "1": [
+                {
+                  "player": 1,
+                  "contribution": 20,
+                  "payoff": 21.2
+                },
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 16.2
+                },
+                {
+                  "player": null,
+                  "contribution": 13,
+                  "payoff": 28.2
+                },
+                {
+                  "player": null,
+                  "contribution": 0,
+                  "payoff": 26.2
+                }
+              ],
+              "2": [
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 21.2
+                },
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 16.2
+                },
+                {
+                  "player": 2,
+                  "contribution": 13,
+                  "payoff": 28.2
+                },
+                {
+                  "player": null,
+                  "contribution": 0,
+                  "payoff": 26.2
+                }
+              ],
+              "3": [
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 21.2
+                },
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 16.2
+                },
+                {
+                  "player": null,
+                  "contribution": 13,
+                  "payoff": 28.2
+                },
+                {
+                  "player": 3,
+                  "contribution": 0,
+                  "payoff": 26.2
+                }
+              ],
+              "4": [
+                {
+                  "player": 4,
+                  "contribution": 20,
+                  "payoff": 16.2
+                },
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 21.2
+                },
+                {
+                  "player": null,
+                  "contribution": 13,
+                  "payoff": 28.2
+                },
+                {
+                  "player": null,
+                  "contribution": 0,
+                  "payoff": 26.2
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "after": {
+      "round": 3,
+      "phase": "introduction",
+      "properties": {
+        "computed": {
+          "own": {
+            "1": {
+              "endowment": 20,
+              "mpcr": 0.4,
+              "balance": 41.2
+            },
+            "2": {
+              "endowment": 20,
+              "mpcr": 0.4,
+              "balance": 58.2
+            },
+            "3": {
+              "endowment": 20,
+              "mpcr": 0.4,
+              "balance": 51.2
+            },
+            "4": {
+              "endowment": 20,
+              "mpcr": 0.4,
+              "balance": 31.2
+            }
+          }
+        },
+        "primitive": {
+          "endowment": 20,
+          "mpcr": 0.4,
+          "wholeTokens": true,
+          "elicitBeliefs": false,
+          "revealIds": false,
+          "sanctions": {
+            "cost": 1,
+            "effect": -3,
+            "budget": 5
+          }
+        }
+      },
+      "results": [
+        {
+          "round": 1,
+          "settled": {
+            "groupTotal": 50,
+            "provided": true,
+            "efficiency": 1.125,
+            "players": {
+              "1": {
+                "endowment": 20,
+                "contribution": 20,
+                "belief": null,
+                "submitted": true,
+                "poolReturn": 20,
+                "refund": 0,
+                "pointsSent": 0,
+                "sanctionCost": 0,
+                "pointsReceived": 0,
+                "sanctionEffect": 0,
+                "payoff": 20,
+                "balance": 20
+              },
+              "2": {
+                "endowment": 20,
+                "contribution": 10,
+                "belief": null,
+                "submitted": true,
+                "poolReturn": 20,
+                "refund": 0,
+                "pointsSent": 0,
+                "sanctionCost": 0,
+                "pointsReceived": 0,
+                "sanctionEffect": 0,
+                "payoff": 30,
+                "balance": 30
+              },
+              "3": {
+                "endowment": 20,
+                "contribution": 0,
+                "belief": null,
+                "submitted": true,
+                "poolReturn": 20,
+                "refund": 0,
+                "pointsSent": 0,
+                "sanctionCost": 0,
+                "pointsReceived": 5,
+                "sanctionEffect": -15,
+                "payoff": 25,
+                "balance": 25
+              },
+              "4": {
+                "endowment": 20,
+                "contribution": 20,
+                "belief": null,
+                "submitted": true,
+                "poolReturn": 20,
+                "refund": 0,
+                "pointsSent": 5,
+                "sanctionCost": 5,
+                "pointsReceived": 0,
+                "sanctionEffect": 0,
+                "payoff": 15,
+                "balance": 15
+              }
+            },
+            "rows": {
+              "1": [
+                {
+                  "player": 1,
+                  "contribution": 20,
+                  "payoff": 20
+                },
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 15
+                },
+                {
+                  "player": null,
+                  "contribution": 10,
+                  "payoff": 30
+                },
+                {
+                  "player": null,
+                  "contribution": 0,
+                  "payoff": 25
+                }
+              ],
+              "2": [
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 20
+                },
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 15
+                },
+                {
+                  "player": 2,
+                  "contribution": 10,
+                  "payoff": 30
+                },
+                {
+                  "player": null,
+                  "contribution": 0,
+                  "payoff": 25
+                }
+              ],
+              "3": [
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 20
+                },
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 15
+                },
+                {
+                  "player": null,
+                  "contribution": 10,
+                  "payoff": 30
+                },
+                {
+                  "player": 3,
+                  "contribution": 0,
+                  "payoff": 25
+                }
+              ],
+              "4": [
+                {
+                  "player": 4,
+                  "contribution": 20,
+                  "payoff": 15
+                },
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 20
+                },
+                {
+                  "player": null,
+                  "contribution": 10,
+                  "payoff": 30
+                },
+                {
+                  "player": null,
+                  "contribution": 0,
+                  "payoff": 25
+                }
+              ]
+            }
+          }
+        },
+        {
+          "round": 2,
+          "settled": {
+            "groupTotal": 53,
+            "provided": true,
+            "efficiency": 1.1475,
+            "players": {
+              "1": {
+                "endowment": 20,
+                "contribution": 20,
+                "belief": null,
+                "submitted": true,
+                "poolReturn": 21.2,
+                "refund": 0,
+                "pointsSent": 0,
+                "sanctionCost": 0,
+                "pointsReceived": 0,
+                "sanctionEffect": 0,
+                "payoff": 21.2,
+                "balance": 41.2
+              },
+              "2": {
+                "endowment": 20,
+                "contribution": 13,
+                "belief": null,
+                "submitted": true,
+                "poolReturn": 21.2,
+                "refund": 0,
+                "pointsSent": 0,
+                "sanctionCost": 0,
+                "pointsReceived": 0,
+                "sanctionEffect": 0,
+                "payoff": 28.2,
+                "balance": 58.2
+              },
+              "3": {
+                "endowment": 20,
+                "contribution": 0,
+                "belief": null,
+                "submitted": true,
+                "poolReturn": 21.2,
+                "refund": 0,
+                "pointsSent": 0,
+                "sanctionCost": 0,
+                "pointsReceived": 5,
+                "sanctionEffect": -15,
+                "payoff": 26.2,
+                "balance": 51.2
+              },
+              "4": {
+                "endowment": 20,
+                "contribution": 20,
+                "belief": null,
+                "submitted": true,
+                "poolReturn": 21.2,
+                "refund": 0,
+                "pointsSent": 5,
+                "sanctionCost": 5,
+                "pointsReceived": 0,
+                "sanctionEffect": 0,
+                "payoff": 16.2,
+                "balance": 31.2
+              }
+            },
+            "rows": {
+              "1": [
+                {
+                  "player": 1,
+                  "contribution": 20,
+                  "payoff": 21.2
+                },
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 16.2
+                },
+                {
+                  "player": null,
+                  "contribution": 13,
+                  "payoff": 28.2
+                },
+                {
+                  "player": null,
+                  "contribution": 0,
+                  "payoff": 26.2
+                }
+              ],
+              "2": [
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 21.2
+                },
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 16.2
+                },
+                {
+                  "player": 2,
+                  "contribution": 13,
+                  "payoff": 28.2
+                },
+                {
+                  "player": null,
+                  "contribution": 0,
+                  "payoff": 26.2
+                }
+              ],
+              "3": [
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 21.2
+                },
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 16.2
+                },
+                {
+                  "player": null,
+                  "contribution": 13,
+                  "payoff": 28.2
+                },
+                {
+                  "player": 3,
+                  "contribution": 0,
+                  "payoff": 26.2
+                }
+              ],
+              "4": [
+                {
+                  "player": 4,
+                  "contribution": 20,
+                  "payoff": 16.2
+                },
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 21.2
+                },
+                {
+                  "player": null,
+                  "contribution": 13,
+                  "payoff": 28.2
+                },
+                {
+                  "player": null,
+                  "contribution": 0,
+                  "payoff": 26.2
+                }
+              ]
+            }
+          }
+        }
+      ]
+    }
+  },
+  {
+    "round": 3,
+    "phase": "contribution",
+    "before": {
+      "round": 3,
+      "phase": "contribution",
+      "properties": {
+        "computed": {
+          "own": {
+            "1": {
+              "endowment": 20,
+              "mpcr": 0.4,
+              "balance": 41.2
+            },
+            "2": {
+              "endowment": 20,
+              "mpcr": 0.4,
+              "balance": 58.2
+            },
+            "3": {
+              "endowment": 20,
+              "mpcr": 0.4,
+              "balance": 51.2
+            },
+            "4": {
+              "endowment": 20,
+              "mpcr": 0.4,
+              "balance": 31.2
+            }
+          }
+        },
+        "primitive": {
+          "endowment": 20,
+          "mpcr": 0.4,
+          "wholeTokens": true,
+          "elicitBeliefs": false,
+          "revealIds": false,
+          "sanctions": {
+            "cost": 1,
+            "effect": -3,
+            "budget": 5
+          }
+        }
+      },
+      "results": [
+        {
+          "round": 1,
+          "settled": {
+            "groupTotal": 50,
+            "provided": true,
+            "efficiency": 1.125,
+            "players": {
+              "1": {
+                "endowment": 20,
+                "contribution": 20,
+                "belief": null,
+                "submitted": true,
+                "poolReturn": 20,
+                "refund": 0,
+                "pointsSent": 0,
+                "sanctionCost": 0,
+                "pointsReceived": 0,
+                "sanctionEffect": 0,
+                "payoff": 20,
+                "balance": 20
+              },
+              "2": {
+                "endowment": 20,
+                "contribution": 10,
+                "belief": null,
+                "submitted": true,
+                "poolReturn": 20,
+                "refund": 0,
+                "pointsSent": 0,
+                "sanctionCost": 0,
+                "pointsReceived": 0,
+                "sanctionEffect": 0,
+                "payoff": 30,
+                "balance": 30
+              },
+              "3": {
+                "endowment": 20,
+                "contribution": 0,
+                "belief": null,
+                "submitted": true,
+                "poolReturn": 20,
+                "refund": 0,
+                "pointsSent": 0,
+                "sanctionCost": 0,
+                "pointsReceived": 5,
+                "sanctionEffect": -15,
+                "payoff": 25,
+                "balance": 25
+              },
+              "4": {
+                "endowment": 20,
+                "contribution": 20,
+                "belief": null,
+                "submitted": true,
+                "poolReturn": 20,
+                "refund": 0,
+                "pointsSent": 5,
+                "sanctionCost": 5,
+                "pointsReceived": 0,
+                "sanctionEffect": 0,
+                "payoff": 15,
+                "balance": 15
+              }
+            },
+            "rows": {
+              "1": [
+                {
+                  "player": 1,
+                  "contribution": 20,
+                  "payoff": 20
+                },
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 15
+                },
+                {
+                  "player": null,
+                  "contribution": 10,
+                  "payoff": 30
+                },
+                {
+                  "player": null,
+                  "contribution": 0,
+                  "payoff": 25
+                }
+              ],
+              "2": [
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 20
+                },
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 15
+                },
+                {
+                  "player": 2,
+                  "contribution": 10,
+                  "payoff": 30
+                },
+                {
+                  "player": null,
+                  "contribution": 0,
+                  "payoff": 25
+                }
+              ],
+              "3": [
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 20
+                },
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 15
+                },
+                {
+                  "player": null,
+                  "contribution": 10,
+                  "payoff": 30
+                },
+                {
+                  "player": 3,
+                  "contribution": 0,
+                  "payoff": 25
+                }
+              ],
+              "4": [
+                {
+                  "player": 4,
+                  "contribution": 20,
+                  "payoff": 15
+                },
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 20
+                },
+                {
+                  "player": null,
+                  "contribution": 10,
+                  "payoff": 30
+                },
+                {
+                  "player": null,
+                  "contribution": 0,
+                  "payoff": 25
+                }
+              ]
+            }
+          }
+        },
+        {
+          "round": 2,
+          "settled": {
+            "groupTotal": 53,
+            "provided": true,
+            "efficiency": 1.1475,
+            "players": {
+              "1": {
+                "endowment": 20,
+                "contribution": 20,
+                "belief": null,
+                "submitted": true,
+                "poolReturn": 21.2,
+                "refund": 0,
+                "pointsSent": 0,
+                "sanctionCost": 0,
+                "pointsReceived": 0,
+                "sanctionEffect": 0,
+                "payoff": 21.2,
+                "balance": 41.2
+              },
+              "2": {
+                "endowment": 20,
+                "contribution": 13,
+                "belief": null,
+                "submitted": true,
+                "poolReturn": 21.2,
+                "refund": 0,
+                "pointsSent": 0,
+                "sanctionCost": 0,
+                "pointsReceived": 0,
+                "sanctionEffect": 0,
+                "payoff": 28.2,
+                "balance": 58.2
+              },
+              "3": {
+                "endowment": 20,
+                "contribution": 0,
+                "belief": null,
+                "submitted": true,
+                "poolReturn": 21.2,
+                "refund": 0,
+                "pointsSent": 0,
+                "sanctionCost": 0,
+                "pointsReceived": 5,
+                "sanctionEffect": -15,
+                "payoff": 26.2,
+                "balance": 51.2
+              },
+              "4": {
+                "endowment": 20,
+                "contribution": 20,
+                "belief": null,
+                "submitted": true,
+                "poolReturn": 21.2,
+                "refund": 0,
+                "pointsSent": 5,
+                "sanctionCost": 5,
+                "pointsReceived": 0,
+                "sanctionEffect": 0,
+                "payoff": 16.2,
+                "balance": 31.2
+              }
+            },
+            "rows": {
+              "1": [
+                {
+                  "player": 1,
+                  "contribution": 20,
+                  "payoff": 21.2
+                },
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 16.2
+                },
+                {
+                  "player": null,
+                  "contribution": 13,
+                  "payoff": 28.2
+                },
+                {
+                  "player": null,
+                  "contribution": 0,
+                  "payoff": 26.2
+                }
+              ],
+              "2": [
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 21.2
+                },
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 16.2
+                },
+                {
+                  "player": 2,
+                  "contribution": 13,
+                  "payoff": 28.2
+                },
+                {
+                  "player": null,
+                  "contribution": 0,
+                  "payoff": 26.2
+                }
+              ],
+              "3": [
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 21.2
+                },
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 16.2
+                },
+                {
+                  "player": null,
+                  "contribution": 13,
+                  "payoff": 28.2
+                },
+                {
+                  "player": 3,
+                  "contribution": 0,
+                  "payoff": 26.2
+                }
+              ],
+              "4": [
+                {
+                  "player": 4,
+                  "contribution": 20,
+                  "payoff": 16.2
+                },
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 21.2
+                },
+                {
+                  "player": null,
+                  "contribution": 13,
+                  "payoff": 28.2
+                },
+                {
+                  "player": null,
+                  "contribution": 0,
+                  "payoff": 26.2
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "after": {
+      "round": 3,
+      "phase": "contribution",
+      "properties": {
+        "computed": {
+          "own": {
+            "1": {
+              "endowment": 20,
+              "mpcr": 0.4,
+              "balance": 41.2
+            },
+            "2": {
+              "endowment": 20,
+              "mpcr": 0.4,
+              "balance": 58.2
+            },
+            "3": {
+              "endowment": 20,
+              "mpcr": 0.4,
+              "balance": 51.2
+            },
+            "4": {
+              "endowment": 20,
+              "mpcr": 0.4,
+              "balance": 31.2
+            }
+          },
+          "contributions": {
+            "1": {
+              "contribution": 20,
+              "belief": null,
+              "submitted": true
+            },
+            "2": {
+              "contribution": 13,
+              "belief": null,
+              "submitted": true
+            },
+            "3": {
+              "contribution": 0,
+              "belief": null,
+              "submitted": true
+            },
+            "4": {
+              "contribution": 20,
+              "belief": null,
+              "submitted": true
+            }
+          }
+        },
+        "primitive": {
+          "endowment": 20,
+          "mpcr": 0.4,
+          "wholeTokens": true,
+          "elicitBeliefs": false,
+          "revealIds": false,
+          "sanctions": {
+            "cost": 1,
+            "effect": -3,
+            "budget": 5
+          }
+        }
+      },
+      "results": [
+        {
+          "round": 1,
+          "settled": {
+            "groupTotal": 50,
+            "provided": true,
+            "efficiency": 1.125,
+            "players": {
+              "1": {
+                "endowment": 20,
+                "contribution": 20,
+                "belief": null,
+                "submitted": true,
+                "poolReturn": 20,
+                "refund": 0,
+                "pointsSent": 0,
+                "sanctionCost": 0,
+                "pointsReceived": 0,
+                "sanctionEffect": 0,
+                "payoff": 20,
+                "balance": 20
+              },
+              "2": {
+                "endowment": 20,
+                "contribution": 10,
+                "belief": null,
+                "submitted": true,
+                "poolReturn": 20,
+                "refund": 0,
+                "pointsSent": 0,
+                "sanctionCost": 0,
+                "pointsReceived": 0,
+                "sanctionEffect": 0,
+                "payoff": 30,
+                "balance": 30
+              },
+              "3": {
+                "endowment": 20,
+                "contribution": 0,
+                "belief": null,
+                "submitted": true,
+                "poolReturn": 20,
+                "refund": 0,
+                "pointsSent": 0,
+                "sanctionCost": 0,
+                "pointsReceived": 5,
+                "sanctionEffect": -15,
+                "payoff": 25,
+                "balance": 25
+              },
+              "4": {
+                "endowment": 20,
+                "contribution": 20,
+                "belief": null,
+                "submitted": true,
+                "poolReturn": 20,
+                "refund": 0,
+                "pointsSent": 5,
+                "sanctionCost": 5,
+                "pointsReceived": 0,
+                "sanctionEffect": 0,
+                "payoff": 15,
+                "balance": 15
+              }
+            },
+            "rows": {
+              "1": [
+                {
+                  "player": 1,
+                  "contribution": 20,
+                  "payoff": 20
+                },
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 15
+                },
+                {
+                  "player": null,
+                  "contribution": 10,
+                  "payoff": 30
+                },
+                {
+                  "player": null,
+                  "contribution": 0,
+                  "payoff": 25
+                }
+              ],
+              "2": [
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 20
+                },
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 15
+                },
+                {
+                  "player": 2,
+                  "contribution": 10,
+                  "payoff": 30
+                },
+                {
+                  "player": null,
+                  "contribution": 0,
+                  "payoff": 25
+                }
+              ],
+              "3": [
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 20
+                },
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 15
+                },
+                {
+                  "player": null,
+                  "contribution": 10,
+                  "payoff": 30
+                },
+                {
+                  "player": 3,
+                  "contribution": 0,
+                  "payoff": 25
+                }
+              ],
+              "4": [
+                {
+                  "player": 4,
+                  "contribution": 20,
+                  "payoff": 15
+                },
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 20
+                },
+                {
+                  "player": null,
+                  "contribution": 10,
+                  "payoff": 30
+                },
+                {
+                  "player": null,
+                  "contribution": 0,
+                  "payoff": 25
+                }
+              ]
+            }
+          }
+        },
+        {
+          "round": 2,
+          "settled": {
+            "groupTotal": 53,
+            "provided": true,
+            "efficiency": 1.1475,
+            "players": {
+              "1": {
+                "endowment": 20,
+                "contribution": 20,
+                "belief": null,
+                "submitted": true,
+                "poolReturn": 21.2,
+                "refund": 0,
+                "pointsSent": 0,
+                "sanctionCost": 0,
+                "pointsReceived": 0,
+                "sanctionEffect": 0,
+                "payoff": 21.2,
+                "balance": 41.2
+              },
+              "2": {
+                "endowment": 20,
+                "contribution": 13,
+                "belief": null,
+                "submitted": true,
+                "poolReturn": 21.2,
+                "refund": 0,
+                "pointsSent": 0,
+                "sanctionCost": 0,
+                "pointsReceived": 0,
+                "sanctionEffect": 0,
+                "payoff": 28.2,
+                "balance": 58.2
+              },
+              "3": {
+                "endowment": 20,
+                "contribution": 0,
+                "belief": null,
+                "submitted": true,
+                "poolReturn": 21.2,
+                "refund": 0,
+                "pointsSent": 0,
+                "sanctionCost": 0,
+                "pointsReceived": 5,
+                "sanctionEffect": -15,
+                "payoff": 26.2,
+                "balance": 51.2
+              },
+              "4": {
+                "endowment": 20,
+                "contribution": 20,
+                "belief": null,
+                "submitted": true,
+                "poolReturn": 21.2,
+                "refund": 0,
+                "pointsSent": 5,
+                "sanctionCost": 5,
+                "pointsReceived": 0,
+                "sanctionEffect": 0,
+                "payoff": 16.2,
+                "balance": 31.2
+              }
+            },
+            "rows": {
+              "1": [
+                {
+                  "player": 1,
+                  "contribution": 20,
+                  "payoff": 21.2
+                },
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 16.2
+                },
+                {
+                  "player": null,
+                  "contribution": 13,
+                  "payoff": 28.2
+                },
+                {
+                  "player": null,
+                  "contribution": 0,
+                  "payoff": 26.2
+                }
+              ],
+              "2": [
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 21.2
+                },
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 16.2
+                },
+                {
+                  "player": 2,
+                  "contribution": 13,
+                  "payoff": 28.2
+                },
+                {
+                  "player": null,
+                  "contribution": 0,
+                  "payoff": 26.2
+                }
+              ],
+              "3": [
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 21.2
+                },
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 16.2
+                },
+                {
+                  "player": null,
+                  "contribution": 13,
+                  "payoff": 28.2
+                },
+                {
+                  "player": 3,
+                  "contribution": 0,
+                  "payoff": 26.2
+                }
+              ],
+              "4": [
+                {
+                  "player": 4,
+                  "contribution": 20,
+                  "payoff": 16.2
+                },
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 21.2
+                },
+                {
+                  "player": null,
+                  "contribution": 13,
+                  "payoff": 28.2
+                },
+                {
+                  "player": null,
+                  "contribution": 0,
+                  "payoff": 26.2
+                }
+              ]
+            }
+          }
+        }
+      ]
+    }
+  },
+  {
+    "round": 3,
+    "phase": "sanction",
+    "before": {
+      "round": 3,
+      "phase": "sanction",
+      "properties": {
+        "computed": {
+          "own": {
+            "1": {
+              "endowment": 20,
+              "mpcr": 0.4,
+              "balance": 41.2
+            },
+            "2": {
+              "endowment": 20,
+              "mpcr": 0.4,
+              "balance": 58.2
+            },
+            "3": {
+              "endowment": 20,
+              "mpcr": 0.4,
+              "balance": 51.2
+            },
+            "4": {
+              "endowment": 20,
+              "mpcr": 0.4,
+              "balance": 31.2
+            }
+          },
+          "contributions": {
+            "1": {
+              "contribution": 20,
+              "belief": null,
+              "submitted": true
+            },
+            "2": {
+              "contribution": 13,
+              "belief": null,
+              "submitted": true
+            },
+            "3": {
+              "contribution": 0,
+              "belief": null,
+              "submitted": true
+            },
+            "4": {
+              "contribution": 20,
+              "belief": null,
+              "submitted": true
+            }
+          }
+        },
+        "primitive": {
+          "endowment": 20,
+          "mpcr": 0.4,
+          "wholeTokens": true,
+          "elicitBeliefs": false,
+          "revealIds": false,
+          "sanctions": {
+            "cost": 1,
+            "effect": -3,
+            "budget": 5
+          }
+        }
+      },
+      "results": [
+        {
+          "round": 1,
+          "settled": {
+            "groupTotal": 50,
+            "provided": true,
+            "efficiency": 1.125,
+            "players": {
+              "1": {
+                "endowment": 20,
+                "contribution": 20,
+                "belief": null,
+                "submitted": true,
+                "poolReturn": 20,
+                "refund": 0,
+                "pointsSent": 0,
+                "sanctionCost": 0,
+                "pointsReceived": 0,
+                "sanctionEffect": 0,
+                "payoff": 20,
+                "balance": 20
+              },
+              "2": {
+                "endowment": 20,
+                "contribution": 10,
+                "belief": null,
+                "submitted": true,
+                "poolReturn": 20,
+                "refund": 0,
+                "pointsSent": 0,
+                "sanctionCost": 0,
+                "pointsReceived": 0,
+                "sanctionEffect": 0,
+                "payoff": 30,
+                "balance": 30
+              },
+              "3": {
+                "endowment": 20,
+                "contribution": 0,
+                "belief": null,
+                "submitted": true,
+                "poolReturn": 20,
+                "refund": 0,
+                "pointsSent": 0,
+                "sanctionCost": 0,
+                "pointsReceived": 5,
+                "sanctionEffect": -15,
+                "payoff": 25,
+                "balance": 25
+              },
+              "4": {
+                "endowment": 20,
+                "contribution": 20,
+                "belief": null,
+                "submitted": true,
+                "poolReturn": 20,
+                "refund": 0,
+                "pointsSent": 5,
+                "sanctionCost": 5,
+                "pointsReceived": 0,
+                "sanctionEffect": 0,
+                "payoff": 15,
+                "balance": 15
+              }
+            },
+            "rows": {
+              "1": [
+                {
+                  "player": 1,
+                  "contribution": 20,
+                  "payoff": 20
+                },
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 15
+                },
+                {
+                  "player": null,
+                  "contribution": 10,
+                  "payoff": 30
+                },
+                {
+                  "player": null,
+                  "contribution": 0,
+                  "payoff": 25
+                }
+              ],
+              "2": [
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 20
+                },
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 15
+                },
+                {
+                  "player": 2,
+                  "contribution": 10,
+                  "payoff": 30
+                },
+                {
+                  "player": null,
+                  "contribution": 0,
+                  "payoff": 25
+                }
+              ],
+              "3": [
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 20
+                },
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 15
+                },
+                {
+                  "player": null,
+                  "contribution": 10,
+                  "payoff": 30
+                },
+                {
+                  "player": 3,
+                  "contribution": 0,
+                  "payoff": 25
+                }
+              ],
+              "4": [
+                {
+                  "player": 4,
+                  "contribution": 20,
+                  "payoff": 15
+                },
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 20
+                },
+                {
+                  "player": null,
+                  "contribution": 10,
+                  "payoff": 30
+                },
+                {
+                  "player": null,
+                  "contribution": 0,
+                  "payoff": 25
+                }
+              ]
+            }
+          }
+        },
+        {
+          "round": 2,
+          "settled": {
+            "groupTotal": 53,
+            "provided": true,
+            "efficiency": 1.1475,
+            "players": {
+              "1": {
+                "endowment": 20,
+                "contribution": 20,
+                "belief": null,
+                "submitted": true,
+                "poolReturn": 21.2,
+                "refund": 0,
+                "pointsSent": 0,
+                "sanctionCost": 0,
+                "pointsReceived": 0,
+                "sanctionEffect": 0,
+                "payoff": 21.2,
+                "balance": 41.2
+              },
+              "2": {
+                "endowment": 20,
+                "contribution": 13,
+                "belief": null,
+                "submitted": true,
+                "poolReturn": 21.2,
+                "refund": 0,
+                "pointsSent": 0,
+                "sanctionCost": 0,
+                "pointsReceived": 0,
+                "sanctionEffect": 0,
+                "payoff": 28.2,
+                "balance": 58.2
+              },
+              "3": {
+                "endowment": 20,
+                "contribution": 0,
+                "belief": null,
+                "submitted": true,
+                "poolReturn": 21.2,
+                "refund": 0,
+                "pointsSent": 0,
+                "sanctionCost": 0,
+                "pointsReceived": 5,
+                "sanctionEffect": -15,
+                "payoff": 26.2,
+                "balance": 51.2
+              },
+              "4": {
+                "endowment": 20,
+                "contribution": 20,
+                "belief": null,
+                "submitted": true,
+                "poolReturn": 21.2,
+                "refund": 0,
+                "pointsSent": 5,
+                "sanctionCost": 5,
+                "pointsReceived": 0,
+                "sanctionEffect": 0,
+                "payoff": 16.2,
+                "balance": 31.2
+              }
+            },
+            "rows": {
+              "1": [
+                {
+                  "player": 1,
+                  "contribution": 20,
+                  "payoff": 21.2
+                },
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 16.2
+                },
+                {
+                  "player": null,
+                  "contribution": 13,
+                  "payoff": 28.2
+                },
+                {
+                  "player": null,
+                  "contribution": 0,
+                  "payoff": 26.2
+                }
+              ],
+              "2": [
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 21.2
+                },
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 16.2
+                },
+                {
+                  "player": 2,
+                  "contribution": 13,
+                  "payoff": 28.2
+                },
+                {
+                  "player": null,
+                  "contribution": 0,
+                  "payoff": 26.2
+                }
+              ],
+              "3": [
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 21.2
+                },
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 16.2
+                },
+                {
+                  "player": null,
+                  "contribution": 13,
+                  "payoff": 28.2
+                },
+                {
+                  "player": 3,
+                  "contribution": 0,
+                  "payoff": 26.2
+                }
+              ],
+              "4": [
+                {
+                  "player": 4,
+                  "contribution": 20,
+                  "payoff": 16.2
+                },
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 21.2
+                },
+                {
+                  "player": null,
+                  "contribution": 13,
+                  "payoff": 28.2
+                },
+                {
+                  "player": null,
+                  "contribution": 0,
+                  "payoff": 26.2
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "after": {
+      "round": 3,
+      "phase": "sanction",
+      "properties": {
+        "computed": {
+          "own": {
+            "1": {
+              "endowment": 20,
+              "mpcr": 0.4,
+              "balance": 41.2
+            },
+            "2": {
+              "endowment": 20,
+              "mpcr": 0.4,
+              "balance": 58.2
+            },
+            "3": {
+              "endowment": 20,
+              "mpcr": 0.4,
+              "balance": 51.2
+            },
+            "4": {
+              "endowment": 20,
+              "mpcr": 0.4,
+              "balance": 31.2
+            }
+          },
+          "contributions": {
+            "1": {
+              "contribution": 20,
+              "belief": null,
+              "submitted": true
+            },
+            "2": {
+              "contribution": 13,
+              "belief": null,
+              "submitted": true
+            },
+            "3": {
+              "contribution": 0,
+              "belief": null,
+              "submitted": true
+            },
+            "4": {
+              "contribution": 20,
+              "belief": null,
+              "submitted": true
+            }
+          },
+          "sanctions": {
+            "1": [],
+            "2": [],
+            "3": [],
+            "4": [
+              {
+                "target": 3,
+                "points": 5
+              }
+            ]
+          }
+        },
+        "primitive": {
+          "endowment": 20,
+          "mpcr": 0.4,
+          "wholeTokens": true,
+          "elicitBeliefs": false,
+          "revealIds": false,
+          "sanctions": {
+            "cost": 1,
+            "effect": -3,
+            "budget": 5
+          }
+        }
+      },
+      "results": [
+        {
+          "round": 1,
+          "settled": {
+            "groupTotal": 50,
+            "provided": true,
+            "efficiency": 1.125,
+            "players": {
+              "1": {
+                "endowment": 20,
+                "contribution": 20,
+                "belief": null,
+                "submitted": true,
+                "poolReturn": 20,
+                "refund": 0,
+                "pointsSent": 0,
+                "sanctionCost": 0,
+                "pointsReceived": 0,
+                "sanctionEffect": 0,
+                "payoff": 20,
+                "balance": 20
+              },
+              "2": {
+                "endowment": 20,
+                "contribution": 10,
+                "belief": null,
+                "submitted": true,
+                "poolReturn": 20,
+                "refund": 0,
+                "pointsSent": 0,
+                "sanctionCost": 0,
+                "pointsReceived": 0,
+                "sanctionEffect": 0,
+                "payoff": 30,
+                "balance": 30
+              },
+              "3": {
+                "endowment": 20,
+                "contribution": 0,
+                "belief": null,
+                "submitted": true,
+                "poolReturn": 20,
+                "refund": 0,
+                "pointsSent": 0,
+                "sanctionCost": 0,
+                "pointsReceived": 5,
+                "sanctionEffect": -15,
+                "payoff": 25,
+                "balance": 25
+              },
+              "4": {
+                "endowment": 20,
+                "contribution": 20,
+                "belief": null,
+                "submitted": true,
+                "poolReturn": 20,
+                "refund": 0,
+                "pointsSent": 5,
+                "sanctionCost": 5,
+                "pointsReceived": 0,
+                "sanctionEffect": 0,
+                "payoff": 15,
+                "balance": 15
+              }
+            },
+            "rows": {
+              "1": [
+                {
+                  "player": 1,
+                  "contribution": 20,
+                  "payoff": 20
+                },
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 15
+                },
+                {
+                  "player": null,
+                  "contribution": 10,
+                  "payoff": 30
+                },
+                {
+                  "player": null,
+                  "contribution": 0,
+                  "payoff": 25
+                }
+              ],
+              "2": [
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 20
+                },
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 15
+                },
+                {
+                  "player": 2,
+                  "contribution": 10,
+                  "payoff": 30
+                },
+                {
+                  "player": null,
+                  "contribution": 0,
+                  "payoff": 25
+                }
+              ],
+              "3": [
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 20
+                },
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 15
+                },
+                {
+                  "player": null,
+                  "contribution": 10,
+                  "payoff": 30
+                },
+                {
+                  "player": 3,
+                  "contribution": 0,
+                  "payoff": 25
+                }
+              ],
+              "4": [
+                {
+                  "player": 4,
+                  "contribution": 20,
+                  "payoff": 15
+                },
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 20
+                },
+                {
+                  "player": null,
+                  "contribution": 10,
+                  "payoff": 30
+                },
+                {
+                  "player": null,
+                  "contribution": 0,
+                  "payoff": 25
+                }
+              ]
+            }
+          }
+        },
+        {
+          "round": 2,
+          "settled": {
+            "groupTotal": 53,
+            "provided": true,
+            "efficiency": 1.1475,
+            "players": {
+              "1": {
+                "endowment": 20,
+                "contribution": 20,
+                "belief": null,
+                "submitted": true,
+                "poolReturn": 21.2,
+                "refund": 0,
+                "pointsSent": 0,
+                "sanctionCost": 0,
+                "pointsReceived": 0,
+                "sanctionEffect": 0,
+                "payoff": 21.2,
+                "balance": 41.2
+              },
+              "2": {
+                "endowment": 20,
+                "contribution": 13,
+                "belief": null,
+                "submitted": true,
+                "poolReturn": 21.2,
+                "refund": 0,
+                "pointsSent": 0,
+                "sanctionCost": 0,
+                "pointsReceived": 0,
+                "sanctionEffect": 0,
+                "payoff": 28.2,
+                "balance": 58.2
+              },
+              "3": {
+                "endowment": 20,
+                "contribution": 0,
+                "belief": null,
+                "submitted": true,
+                "poolReturn": 21.2,
+                "refund": 0,
+                "pointsSent": 0,
+                "sanctionCost": 0,
+                "pointsReceived": 5,
+                "sanctionEffect": -15,
+                "payoff": 26.2,
+                "balance": 51.2
+              },
+              "4": {
+                "endowment": 20,
+                "contribution": 20,
+                "belief": null,
+                "submitted": true,
+                "poolReturn": 21.2,
+                "refund": 0,
+                "pointsSent": 5,
+                "sanctionCost": 5,
+                "pointsReceived": 0,
+                "sanctionEffect": 0,
+                "payoff": 16.2,
+                "balance": 31.2
+              }
+            },
+            "rows": {
+              "1": [
+                {
+                  "player": 1,
+                  "contribution": 20,
+                  "payoff": 21.2
+                },
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 16.2
+                },
+                {
+                  "player": null,
+                  "contribution": 13,
+                  "payoff": 28.2
+                },
+                {
+                  "player": null,
+                  "contribution": 0,
+                  "payoff": 26.2
+                }
+              ],
+              "2": [
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 21.2
+                },
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 16.2
+                },
+                {
+                  "player": 2,
+                  "contribution": 13,
+                  "payoff": 28.2
+                },
+                {
+                  "player": null,
+                  "contribution": 0,
+                  "payoff": 26.2
+                }
+              ],
+              "3": [
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 21.2
+                },
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 16.2
+                },
+                {
+                  "player": null,
+                  "contribution": 13,
+                  "payoff": 28.2
+                },
+                {
+                  "player": 3,
+                  "contribution": 0,
+                  "payoff": 26.2
+                }
+              ],
+              "4": [
+                {
+                  "player": 4,
+                  "contribution": 20,
+                  "payoff": 16.2
+                },
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 21.2
+                },
+                {
+                  "player": null,
+                  "contribution": 13,
+                  "payoff": 28.2
+                },
+                {
+                  "player": null,
+                  "contribution": 0,
+                  "payoff": 26.2
+                }
+              ]
+            }
+          }
+        }
+      ]
+    }
+  },
+  {
+    "round": 3,
+    "phase": "results",
+    "before": {
+      "round": 3,
+      "phase": "results",
+      "properties": {
+        "computed": {
+          "own": {
+            "1": {
+              "endowment": 20,
+              "mpcr": 0.4,
+              "balance": 41.2
+            },
+            "2": {
+              "endowment": 20,
+              "mpcr": 0.4,
+              "balance": 58.2
+            },
+            "3": {
+              "endowment": 20,
+              "mpcr": 0.4,
+              "balance": 51.2
+            },
+            "4": {
+              "endowment": 20,
+              "mpcr": 0.4,
+              "balance": 31.2
+            }
+          },
+          "contributions": {
+            "1": {
+              "contribution": 20,
+              "belief": null,
+              "submitted": true
+            },
+            "2": {
+              "contribution": 13,
+              "belief": null,
+              "submitted": true
+            },
+            "3": {
+              "contribution": 0,
+              "belief": null,
+              "submitted": true
+            },
+            "4": {
+              "contribution": 20,
+              "belief": null,
+              "submitted": true
+            }
+          },
+          "sanctions": {
+            "1": [],
+            "2": [],
+            "3": [],
+            "4": [
+              {
+                "target": 3,
+                "points": 5
+              }
+            ]
+          }
+        },
+        "primitive": {
+          "endowment": 20,
+          "mpcr": 0.4,
+          "wholeTokens": true,
+          "elicitBeliefs": false,
+          "revealIds": false,
+          "sanctions": {
+            "cost": 1,
+            "effect": -3,
+            "budget": 5
+          }
+        }
+      },
+      "results": [
+        {
+          "round": 1,
+          "settled": {
+            "groupTotal": 50,
+            "provided": true,
+            "efficiency": 1.125,
+            "players": {
+              "1": {
+                "endowment": 20,
+                "contribution": 20,
+                "belief": null,
+                "submitted": true,
+                "poolReturn": 20,
+                "refund": 0,
+                "pointsSent": 0,
+                "sanctionCost": 0,
+                "pointsReceived": 0,
+                "sanctionEffect": 0,
+                "payoff": 20,
+                "balance": 20
+              },
+              "2": {
+                "endowment": 20,
+                "contribution": 10,
+                "belief": null,
+                "submitted": true,
+                "poolReturn": 20,
+                "refund": 0,
+                "pointsSent": 0,
+                "sanctionCost": 0,
+                "pointsReceived": 0,
+                "sanctionEffect": 0,
+                "payoff": 30,
+                "balance": 30
+              },
+              "3": {
+                "endowment": 20,
+                "contribution": 0,
+                "belief": null,
+                "submitted": true,
+                "poolReturn": 20,
+                "refund": 0,
+                "pointsSent": 0,
+                "sanctionCost": 0,
+                "pointsReceived": 5,
+                "sanctionEffect": -15,
+                "payoff": 25,
+                "balance": 25
+              },
+              "4": {
+                "endowment": 20,
+                "contribution": 20,
+                "belief": null,
+                "submitted": true,
+                "poolReturn": 20,
+                "refund": 0,
+                "pointsSent": 5,
+                "sanctionCost": 5,
+                "pointsReceived": 0,
+                "sanctionEffect": 0,
+                "payoff": 15,
+                "balance": 15
+              }
+            },
+            "rows": {
+              "1": [
+                {
+                  "player": 1,
+                  "contribution": 20,
+                  "payoff": 20
+                },
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 15
+                },
+                {
+                  "player": null,
+                  "contribution": 10,
+                  "payoff": 30
+                },
+                {
+                  "player": null,
+                  "contribution": 0,
+                  "payoff": 25
+                }
+              ],
+              "2": [
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 20
+                },
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 15
+                },
+                {
+                  "player": 2,
+                  "contribution": 10,
+                  "payoff": 30
+                },
+                {
+                  "player": null,
+                  "contribution": 0,
+                  "payoff": 25
+                }
+              ],
+              "3": [
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 20
+                },
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 15
+                },
+                {
+                  "player": null,
+                  "contribution": 10,
+                  "payoff": 30
+                },
+                {
+                  "player": 3,
+                  "contribution": 0,
+                  "payoff": 25
+                }
+              ],
+              "4": [
+                {
+                  "player": 4,
+                  "contribution": 20,
+                  "payoff": 15
+                },
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 20
+                },
+                {
+                  "player": null,
+                  "contribution": 10,
+                  "payoff": 30
+                },
+                {
+                  "player": null,
+                  "contribution": 0,
+                  "payoff": 25
+                }
+              ]
+            }
+          }
+        },
+        {
+          "round": 2,
+          "settled": {
+            "groupTotal": 53,
+            "provided": true,
+            "efficiency": 1.1475,
+            "players": {
+              "1": {
+                "endowment": 20,
+                "contribution": 20,
+                "belief": null,
+                "submitted": true,
+                "poolReturn": 21.2,
+                "refund": 0,
+                "pointsSent": 0,
+                "sanctionCost": 0,
+                "pointsReceived": 0,
+                "sanctionEffect": 0,
+                "payoff": 21.2,
+                "balance": 41.2
+              },
+              "2": {
+                "endowment": 20,
+                "contribution": 13,
+                "belief": null,
+                "submitted": true,
+                "poolReturn": 21.2,
+                "refund": 0,
+                "pointsSent": 0,
+                "sanctionCost": 0,
+                "pointsReceived": 0,
+                "sanctionEffect": 0,
+                "payoff": 28.2,
+                "balance": 58.2
+              },
+              "3": {
+                "endowment": 20,
+                "contribution": 0,
+                "belief": null,
+                "submitted": true,
+                "poolReturn": 21.2,
+                "refund": 0,
+                "pointsSent": 0,
+                "sanctionCost": 0,
+                "pointsReceived": 5,
+                "sanctionEffect": -15,
+                "payoff": 26.2,
+                "balance": 51.2
+              },
+              "4": {
+                "endowment": 20,
+                "contribution": 20,
+                "belief": null,
+                "submitted": true,
+                "poolReturn": 21.2,
+                "refund": 0,
+                "pointsSent": 5,
+                "sanctionCost": 5,
+                "pointsReceived": 0,
+                "sanctionEffect": 0,
+                "payoff": 16.2,
+                "balance": 31.2
+              }
+            },
+            "rows": {
+              "1": [
+                {
+                  "player": 1,
+                  "contribution": 20,
+                  "payoff": 21.2
+                },
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 16.2
+                },
+                {
+                  "player": null,
+                  "contribution": 13,
+                  "payoff": 28.2
+                },
+                {
+                  "player": null,
+                  "contribution": 0,
+                  "payoff": 26.2
+                }
+              ],
+              "2": [
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 21.2
+                },
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 16.2
+                },
+                {
+                  "player": 2,
+                  "contribution": 13,
+                  "payoff": 28.2
+                },
+                {
+                  "player": null,
+                  "contribution": 0,
+                  "payoff": 26.2
+                }
+              ],
+              "3": [
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 21.2
+                },
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 16.2
+                },
+                {
+                  "player": null,
+                  "contribution": 13,
+                  "payoff": 28.2
+                },
+                {
+                  "player": 3,
+                  "contribution": 0,
+                  "payoff": 26.2
+                }
+              ],
+              "4": [
+                {
+                  "player": 4,
+                  "contribution": 20,
+                  "payoff": 16.2
+                },
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 21.2
+                },
+                {
+                  "player": null,
+                  "contribution": 13,
+                  "payoff": 28.2
+                },
+                {
+                  "player": null,
+                  "contribution": 0,
+                  "payoff": 26.2
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "after": {
+      "round": 3,
+      "phase": "results",
+      "properties": {
+        "computed": {
+          "own": {
+            "1": {
+              "endowment": 20,
+              "mpcr": 0.4,
+              "balance": 41.2
+            },
+            "2": {
+              "endowment": 20,
+              "mpcr": 0.4,
+              "balance": 58.2
+            },
+            "3": {
+              "endowment": 20,
+              "mpcr": 0.4,
+              "balance": 51.2
+            },
+            "4": {
+              "endowment": 20,
+              "mpcr": 0.4,
+              "balance": 31.2
+            }
+          },
+          "contributions": {
+            "1": {
+              "contribution": 20,
+              "belief": null,
+              "submitted": true
+            },
+            "2": {
+              "contribution": 13,
+              "belief": null,
+              "submitted": true
+            },
+            "3": {
+              "contribution": 0,
+              "belief": null,
+              "submitted": true
+            },
+            "4": {
+              "contribution": 20,
+              "belief": null,
+              "submitted": true
+            }
+          },
+          "sanctions": {
+            "1": [],
+            "2": [],
+            "3": [],
+            "4": [
+              {
+                "target": 3,
+                "points": 5
+              }
+            ]
+          }
+        },
+        "primitive": {
+          "endowment": 20,
+          "mpcr": 0.4,
+          "wholeTokens": true,
+          "elicitBeliefs": false,
+          "revealIds": false,
+          "sanctions": {
+            "cost": 1,
+            "effect": -3,
+            "budget": 5
+          }
+        }
+      },
+      "results": [
+        {
+          "round": 1,
+          "settled": {
+            "groupTotal": 50,
+            "provided": true,
+            "efficiency": 1.125,
+            "players": {
+              "1": {
+                "endowment": 20,
+                "contribution": 20,
+                "belief": null,
+                "submitted": true,
+                "poolReturn": 20,
+                "refund": 0,
+                "pointsSent": 0,
+                "sanctionCost": 0,
+                "pointsReceived": 0,
+                "sanctionEffect": 0,
+                "payoff": 20,
+                "balance": 20
+              },
+              "2": {
+                "endowment": 20,
+                "contribution": 10,
+                "belief": null,
+                "submitted": true,
+                "poolReturn": 20,
+                "refund": 0,
+                "pointsSent": 0,
+                "sanctionCost": 0,
+                "pointsReceived": 0,
+                "sanctionEffect": 0,
+                "payoff": 30,
+                "balance": 30
+              },
+              "3": {
+                "endowment": 20,
+                "contribution": 0,
+                "belief": null,
+                "submitted": true,
+                "poolReturn": 20,
+                "refund": 0,
+                "pointsSent": 0,
+                "sanctionCost": 0,
+                "pointsReceived": 5,
+                "sanctionEffect": -15,
+                "payoff": 25,
+                "balance": 25
+              },
+              "4": {
+                "endowment": 20,
+                "contribution": 20,
+                "belief": null,
+                "submitted": true,
+                "poolReturn": 20,
+                "refund": 0,
+                "pointsSent": 5,
+                "sanctionCost": 5,
+                "pointsReceived": 0,
+                "sanctionEffect": 0,
+                "payoff": 15,
+                "balance": 15
+              }
+            },
+            "rows": {
+              "1": [
+                {
+                  "player": 1,
+                  "contribution": 20,
+                  "payoff": 20
+                },
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 15
+                },
+                {
+                  "player": null,
+                  "contribution": 10,
+                  "payoff": 30
+                },
+                {
+                  "player": null,
+                  "contribution": 0,
+                  "payoff": 25
+                }
+              ],
+              "2": [
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 20
+                },
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 15
+                },
+                {
+                  "player": 2,
+                  "contribution": 10,
+                  "payoff": 30
+                },
+                {
+                  "player": null,
+                  "contribution": 0,
+                  "payoff": 25
+                }
+              ],
+              "3": [
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 20
+                },
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 15
+                },
+                {
+                  "player": null,
+                  "contribution": 10,
+                  "payoff": 30
+                },
+                {
+                  "player": 3,
+                  "contribution": 0,
+                  "payoff": 25
+                }
+              ],
+              "4": [
+                {
+                  "player": 4,
+                  "contribution": 20,
+                  "payoff": 15
+                },
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 20
+                },
+                {
+                  "player": null,
+                  "contribution": 10,
+                  "payoff": 30
+                },
+                {
+                  "player": null,
+                  "contribution": 0,
+                  "payoff": 25
+                }
+              ]
+            }
+          }
+        },
+        {
+          "round": 2,
+          "settled": {
+            "groupTotal": 53,
+            "provided": true,
+            "efficiency": 1.1475,
+            "players": {
+              "1": {
+                "endowment": 20,
+                "contribution": 20,
+                "belief": null,
+                "submitted": true,
+                "poolReturn": 21.2,
+                "refund": 0,
+                "pointsSent": 0,
+                "sanctionCost": 0,
+                "pointsReceived": 0,
+                "sanctionEffect": 0,
+                "payoff": 21.2,
+                "balance": 41.2
+              },
+              "2": {
+                "endowment": 20,
+                "contribution": 13,
+                "belief": null,
+                "submitted": true,
+                "poolReturn": 21.2,
+                "refund": 0,
+                "pointsSent": 0,
+                "sanctionCost": 0,
+                "pointsReceived": 0,
+                "sanctionEffect": 0,
+                "payoff": 28.2,
+                "balance": 58.2
+              },
+              "3": {
+                "endowment": 20,
+                "contribution": 0,
+                "belief": null,
+                "submitted": true,
+                "poolReturn": 21.2,
+                "refund": 0,
+                "pointsSent": 0,
+                "sanctionCost": 0,
+                "pointsReceived": 5,
+                "sanctionEffect": -15,
+                "payoff": 26.2,
+                "balance": 51.2
+              },
+              "4": {
+                "endowment": 20,
+                "contribution": 20,
+                "belief": null,
+                "submitted": true,
+                "poolReturn": 21.2,
+                "refund": 0,
+                "pointsSent": 5,
+                "sanctionCost": 5,
+                "pointsReceived": 0,
+                "sanctionEffect": 0,
+                "payoff": 16.2,
+                "balance": 31.2
+              }
+            },
+            "rows": {
+              "1": [
+                {
+                  "player": 1,
+                  "contribution": 20,
+                  "payoff": 21.2
+                },
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 16.2
+                },
+                {
+                  "player": null,
+                  "contribution": 13,
+                  "payoff": 28.2
+                },
+                {
+                  "player": null,
+                  "contribution": 0,
+                  "payoff": 26.2
+                }
+              ],
+              "2": [
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 21.2
+                },
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 16.2
+                },
+                {
+                  "player": 2,
+                  "contribution": 13,
+                  "payoff": 28.2
+                },
+                {
+                  "player": null,
+                  "contribution": 0,
+                  "payoff": 26.2
+                }
+              ],
+              "3": [
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 21.2
+                },
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 16.2
+                },
+                {
+                  "player": null,
+                  "contribution": 13,
+                  "payoff": 28.2
+                },
+                {
+                  "player": 3,
+                  "contribution": 0,
+                  "payoff": 26.2
+                }
+              ],
+              "4": [
+                {
+                  "player": 4,
+                  "contribution": 20,
+                  "payoff": 16.2
+                },
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 21.2
+                },
+                {
+                  "player": null,
+                  "contribution": 13,
+                  "payoff": 28.2
+                },
+                {
+                  "player": null,
+                  "contribution": 0,
+                  "payoff": 26.2
+                }
+              ]
+            }
+          }
+        },
+        {
+          "round": 3,
+          "settled": {
+            "groupTotal": 53,
+            "provided": true,
+            "efficiency": 1.1475,
+            "players": {
+              "1": {
+                "endowment": 20,
+                "contribution": 20,
+                "belief": null,
+                "submitted": true,
+                "poolReturn": 21.2,
+                "refund": 0,
+                "pointsSent": 0,
+                "sanctionCost": 0,
+                "pointsReceived": 0,
+                "sanctionEffect": 0,
+                "payoff": 21.2,
+                "balance": 62.4
+              },
+              "2": {
+                "endowment": 20,
+                "contribution": 13,
+                "belief": null,
+                "submitted": true,
+                "poolReturn": 21.2,
+                "refund": 0,
+                "pointsSent": 0,
+                "sanctionCost": 0,
+                "pointsReceived": 0,
+                "sanctionEffect": 0,
+                "payoff": 28.2,
+                "balance": 86.4
+              },
+              "3": {
+                "endowment": 20,
+                "contribution": 0,
+                "belief": null,
+                "submitted": true,
+                "poolReturn": 21.2,
+                "refund": 0,
+                "pointsSent": 0,
+                "sanctionCost": 0,
+                "pointsReceived": 5,
+                "sanctionEffect": -15,
+                "payoff": 26.2,
+                "balance": 77.4
+              },
+              "4": {
+                "endowment": 20,
+                "contribution": 20,
+                "belief": null,
+                "submitted": true,
+                "poolReturn": 21.2,
+                "refund": 0,
+                "pointsSent": 5,
+                "sanctionCost": 5,
+                "pointsReceived": 0,
+                "sanctionEffect": 0,
+                "payoff": 16.2,
+                "balance": 47.4
+              }
+            },
+            "rows": {
+              "1": [
+                {
+                  "player": 1,
+                  "contribution": 20,
+                  "payoff": 21.2
+                },
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 16.2
+                },
+                {
+                  "player": null,
+                  "contribution": 13,
+                  "payoff": 28.2
+                },
+                {
+                  "player": null,
+                  "contribution": 0,
+                  "payoff": 26.2
+                }
+              ],
+              "2": [
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 21.2
+                },
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 16.2
+                },
+                {
+                  "player": 2,
+                  "contribution": 13,
+                  "payoff": 28.2
+                },
+                {
+                  "player": null,
+                  "contribution": 0,
+                  "payoff": 26.2
+                }
+              ],
+              "3": [
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 21.2
+                },
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 16.2
+                },
+                {
+                  "player": null,
+                  "contribution": 13,
+                  "payoff": 28.2
+                },
+                {
+                  "player": 3,
+                  "contribution": 0,
+                  "payoff": 26.2
+                }
+              ],
+              "4": [
+                {
+                  "player": 4,
+                  "contribution": 20,
+                  "payoff": 16.2
+                },
+                {
+                  "player": null,
+                  "contribution": 20,
+                  "payoff": 21.2
+                },
+                {
+                  "player": null,
+                  "contribution": 13,
+                  "payoff": 28.2
+                },
+                {
+                  "player": null,
+                  "contribution": 0,
+                  "payoff": 26.2
+                }
+              ]
+            }
+          }
+        }
+      ]
+    }
+  }
+]

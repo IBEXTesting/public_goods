@@ -1,0 +1,30 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "SubmitSanctionsPayload",
+  "description": "A player's decision in the sanction phase.",
+  "x-meta": {
+    "extends": "standard:components/common/messages/client/MessagePayload"
+  },
+  "allOf": [
+    {
+      "$ref": "standard:components/common/messages/client/MessagePayload.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "points": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "description": "One entry per row of the other players shown to the sender."
+        }
+      },
+      "required": [
+        "points"
+      ],
+      "additionalProperties": false
+    }
+  ]
+}

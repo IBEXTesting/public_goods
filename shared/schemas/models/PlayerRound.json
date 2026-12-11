@@ -1,0 +1,84 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "PlayerRound",
+  "description": "One player's round in full. Private.",
+  "type": "object",
+  "properties": {
+    "endowment": {
+      "type": "number",
+      "exclusiveMinimum": 0,
+      "description": "Tokens received."
+    },
+    "contribution": {
+      "type": "number",
+      "minimum": 0,
+      "description": "Tokens contributed."
+    },
+    "submitted": {
+      "type": "boolean",
+      "description": "False when the player did not decide in time."
+    },
+    "belief": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "x-meta": {
+        "tsType": "number | null"
+      },
+      "description": "Belief about the others' average contribution; null when not asked."
+    },
+    "poolReturn": {
+      "type": "number",
+      "minimum": 0,
+      "description": "Points received from the pool."
+    },
+    "refund": {
+      "type": "number",
+      "minimum": 0,
+      "description": "Tokens returned because the threshold was missed."
+    },
+    "pointsSent": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Points assigned to others."
+    },
+    "sanctionCost": {
+      "type": "number",
+      "minimum": 0,
+      "description": "Points paid for them."
+    },
+    "pointsReceived": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Points received from others."
+    },
+    "sanctionEffect": {
+      "type": "number",
+      "description": "Change of the payoff from them."
+    },
+    "payoff": {
+      "type": "number",
+      "description": "Points earned this round."
+    },
+    "balance": {
+      "type": "number",
+      "description": "Points earned so far."
+    }
+  },
+  "required": [
+    "endowment",
+    "contribution",
+    "submitted",
+    "belief",
+    "poolReturn",
+    "refund",
+    "pointsSent",
+    "sanctionCost",
+    "pointsReceived",
+    "sanctionEffect",
+    "payoff",
+    "balance"
+  ],
+  "additionalProperties": false
+}

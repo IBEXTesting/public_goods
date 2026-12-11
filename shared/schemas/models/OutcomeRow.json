@@ -1,0 +1,34 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "OutcomeRow",
+  "description": "One player's round as another player sees it.",
+  "type": "object",
+  "properties": {
+    "player": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 1,
+      "x-meta": {
+        "tsType": "number | null"
+      },
+      "description": "Player number; null for the others unless the treatment reveals identities."
+    },
+    "contribution": {
+      "type": "number",
+      "minimum": 0,
+      "description": "Tokens contributed."
+    },
+    "payoff": {
+      "type": "number",
+      "description": "Points earned this round."
+    }
+  },
+  "required": [
+    "player",
+    "contribution",
+    "payoff"
+  ],
+  "additionalProperties": false
+}

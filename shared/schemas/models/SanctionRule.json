@@ -1,0 +1,28 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "SanctionRule",
+  "description": "The punishment or reward treatment.",
+  "type": "object",
+  "properties": {
+    "cost": {
+      "type": "number",
+      "minimum": 0,
+      "description": "Points the sender pays for each point assigned."
+    },
+    "effect": {
+      "type": "number",
+      "description": "Change of the recipient's payoff for each point received: negative to punish, positive to reward."
+    },
+    "budget": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "Points a player may assign in total in a round."
+    }
+  },
+  "required": [
+    "cost",
+    "effect",
+    "budget"
+  ],
+  "additionalProperties": false
+}

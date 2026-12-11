@@ -1,0 +1,13 @@
+{
+  "$schema": "standard:components/common/Component.json",
+  "name": "contribution",
+  "dependencies": [],
+  "clientMessages": [
+    "submit-contribution"
+  ],
+  "serverMessages": [
+    "contribution-confirmed",
+    "contribution-refused",
+    "contribution-progress"
+  ]
+}
