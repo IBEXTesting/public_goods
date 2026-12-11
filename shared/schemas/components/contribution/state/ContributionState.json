@@ -1,0 +1,34 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "ContributionState",
+  "x-meta": {
+    "extends": "standard:components/common/ComponentState"
+  },
+  "allOf": [
+    {
+      "$ref": "standard:components/common/ComponentState.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "contributions": {
+          "type": "object",
+          "additionalProperties": {
+            "$ref": "game:models/Contribution.json"
+          },
+          "description": "Keyed by player number. Private: each player sees only their own entry."
+        },
+        "answered": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "How many players have decided."
+        }
+      },
+      "required": [
+        "contributions",
+        "answered"
+      ],
+      "additionalProperties": false
+    }
+  ]
+}

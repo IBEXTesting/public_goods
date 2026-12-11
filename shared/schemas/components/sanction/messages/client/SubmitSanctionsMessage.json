@@ -1,0 +1,28 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "SubmitSanctionsMessage",
+  "x-meta": {
+    "extends": "standard:components/common/messages/client/ClientMessage"
+  },
+  "allOf": [
+    {
+      "$ref": "standard:components/common/messages/client/ClientMessage.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "meta": {
+          "$ref": "game:components/sanction/messages/client/SubmitSanctionsMeta.json"
+        },
+        "payload": {
+          "$ref": "game:components/sanction/messages/client/SubmitSanctionsPayload.json"
+        }
+      },
+      "required": [
+        "meta",
+        "payload"
+      ],
+      "additionalProperties": false
+    }
+  ]
+}

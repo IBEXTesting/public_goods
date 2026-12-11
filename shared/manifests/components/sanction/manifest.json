@@ -1,0 +1,13 @@
+{
+  "$schema": "standard:components/common/Component.json",
+  "name": "sanction",
+  "dependencies": [],
+  "clientMessages": [
+    "submit-sanctions"
+  ],
+  "serverMessages": [
+    "sanctions-confirmed",
+    "sanctions-refused",
+    "sanctions-progress"
+  ]
+}

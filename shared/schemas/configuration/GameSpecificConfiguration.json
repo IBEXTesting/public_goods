@@ -1,0 +1,68 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "GameSpecificConfiguration",
+  "description": "Session configuration for public_goods. Every player has role `member`.",
+  "x-meta": {
+    "extends": "standard:games/common/configuration/GameGenericConfiguration"
+  },
+  "allOf": [
+    {
+      "$ref": "standard:games/common/configuration/GameGenericConfiguration.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "properties": {
+          "type": "object",
+          "properties": {
+            "primitive": {
+              "$ref": "game:configuration/GameSpecificPrimitiveProperties.json"
+            }
+          },
+          "required": [
+            "primitive"
+          ]
+        },
+        "phaseConfigurations": {
+          "type": "object",
+          "properties": {
+            "contribution": {
+              "type": "object",
+              "properties": {
+                "standard:phase_timeout": {
+                  "$ref": "standard:components/phase_timeout/configurations/PhaseTimeoutConfiguration.json",
+                  "description": "Optional. With it, a player who has not decided in time contributes nothing; without it, the phase waits for every player."
+                }
+              },
+              "additionalProperties": false
+            },
+            "sanction": {
+              "type": "object",
+              "properties": {
+                "standard:phase_timeout": {
+                  "$ref": "standard:components/phase_timeout/configurations/PhaseTimeoutConfiguration.json",
+                  "description": "Optional. With it, a player who has not decided in time assigns no points; without it, the phase waits for every player."
+                }
+              },
+              "additionalProperties": false
+            },
+            "results": {
+              "type": "object",
+              "properties": {
+                "standard:phase_timeout": {
+                  "$ref": "standard:components/phase_timeout/configurations/PhaseTimeoutConfiguration.json",
+                  "description": "Optional. With it, the next round starts after this time even if not everyone is ready; without it, the phase waits for every player."
+                }
+              },
+              "additionalProperties": false
+            }
+          },
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "properties"
+      ]
+    }
+  ]
+}

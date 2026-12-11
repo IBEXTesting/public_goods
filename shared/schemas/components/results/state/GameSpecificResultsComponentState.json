@@ -1,0 +1,22 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "GameSpecificResultsComponentState",
+  "description": "Operational state of the results phase; settled is written by ResultsPhaseBeginningHook.",
+  "x-meta": {
+    "extends": "standard:components/common/ComponentState"
+  },
+  "allOf": [
+    {
+      "$ref": "standard:components/common/ComponentState.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "settled": {
+          "$ref": "game:models/SettledRound.json"
+        }
+      },
+      "additionalProperties": false
+    }
+  ]
+}

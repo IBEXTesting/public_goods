@@ -1,0 +1,69 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "SanctionState",
+  "x-meta": {
+    "extends": "standard:components/common/ComponentState"
+  },
+  "allOf": [
+    {
+      "$ref": "standard:components/common/ComponentState.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "others": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "array",
+            "items": {
+              "$ref": "game:models/OtherContribution.json"
+            }
+          },
+          "description": "The other players' contributions as each player sees them, keyed by player number, written by SanctionPhaseBeginningHook. Private: each player sees only their own list."
+        },
+        "targets": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "array",
+            "items": {
+              "type": "integer",
+              "minimum": 1
+            }
+          },
+          "description": "The player behind each row of others, keyed by player number. Never in a snapshot."
+        },
+        "payoffs": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "number"
+          },
+          "description": "Each player's payoff before points, keyed by player number. Private: each player sees only their own entry."
+        },
+        "answers": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "array",
+            "items": {
+              "type": "integer",
+              "minimum": 0
+            }
+          },
+          "description": "The points each player assigned, one per row of others, keyed by player number. Private: each player sees only their own entry."
+        },
+        "answered": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "How many players have decided."
+        }
+      },
+      "required": [
+        "others",
+        "targets",
+        "payoffs",
+        "answers",
+        "answered"
+      ],
+      "additionalProperties": false
+    }
+  ]
+}

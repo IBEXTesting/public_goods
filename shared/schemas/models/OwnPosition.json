@@ -1,0 +1,29 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "OwnPosition",
+  "description": "What a player starts the round with. Private.",
+  "type": "object",
+  "properties": {
+    "endowment": {
+      "type": "number",
+      "exclusiveMinimum": 0,
+      "description": "Tokens received this round."
+    },
+    "mpcr": {
+      "type": "number",
+      "exclusiveMinimum": 0,
+      "exclusiveMaximum": 1,
+      "description": "Points gained for each token in the pool."
+    },
+    "balance": {
+      "type": "number",
+      "description": "Points earned in the earlier rounds."
+    }
+  },
+  "required": [
+    "endowment",
+    "mpcr",
+    "balance"
+  ],
+  "additionalProperties": false
+}

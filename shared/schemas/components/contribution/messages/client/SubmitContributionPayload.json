@@ -1,0 +1,30 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "SubmitContributionPayload",
+  "description": "A player's decision in the contribution phase.",
+  "x-meta": {
+    "extends": "standard:components/common/messages/client/MessagePayload"
+  },
+  "allOf": [
+    {
+      "$ref": "standard:components/common/messages/client/MessagePayload.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "contribution": {
+          "type": "number",
+          "description": "Tokens put into the pool."
+        },
+        "belief": {
+          "type": "number",
+          "description": "Belief about the others' average contribution, when asked."
+        }
+      },
+      "required": [
+        "contribution"
+      ],
+      "additionalProperties": false
+    }
+  ]
+}

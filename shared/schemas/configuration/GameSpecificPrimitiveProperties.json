@@ -1,0 +1,62 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "GameSpecificPrimitiveProperties",
+  "description": "The parameters and treatments of a public_goods session. Without threshold, sanctions and heterogeneous it is the linear game.",
+  "x-meta": {
+    "extends": "standard:games/common/configuration/GamePrimitiveProperties"
+  },
+  "allOf": [
+    {
+      "$ref": "standard:games/common/configuration/GamePrimitiveProperties.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "endowment": {
+          "type": "number",
+          "exclusiveMinimum": 0,
+          "description": "Tokens each player receives every round."
+        },
+        "mpcr": {
+          "type": "number",
+          "exclusiveMinimum": 0,
+          "exclusiveMaximum": 1,
+          "description": "Points each player gains for each token in the pool. The group's returns together must exceed 1."
+        },
+        "wholeTokens": {
+          "type": "boolean",
+          "description": "Whether contributions must be whole tokens."
+        },
+        "elicitBeliefs": {
+          "type": "boolean",
+          "description": "Whether players state a belief about the others' average contribution."
+        },
+        "revealIds": {
+          "type": "boolean",
+          "description": "Whether contributions are shown with player numbers; otherwise they are anonymous."
+        },
+        "threshold": {
+          "$ref": "game:models/Threshold.json"
+        },
+        "sanctions": {
+          "$ref": "game:models/SanctionRule.json"
+        },
+        "heterogeneous": {
+          "type": "array",
+          "items": {
+            "$ref": "game:models/Member.json"
+          },
+          "description": "Heterogeneous treatment: one entry per player in player order, in place of endowment and mpcr."
+        }
+      },
+      "required": [
+        "endowment",
+        "mpcr",
+        "wholeTokens",
+        "elicitBeliefs",
+        "revealIds"
+      ],
+      "additionalProperties": false
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "rounds": 10,
+  "players": {
+    "definitions": [
+      {
+        "role": "member",
+        "playerNumber": 1
+      },
+      {
+        "role": "member",
+        "playerNumber": 2,
+        "automaton": {
+          "strategy": "full_contributor"
+        }
+      },
+      {
+        "role": "member",
+        "playerNumber": 3,
+        "automaton": {
+          "strategy": "conditional_cooperator"
+        }
+      },
+      {
+        "role": "member",
+        "playerNumber": 4,
+        "automaton": {
+          "strategy": "free_rider"
+        }
+      }
+    ]
+  },
+  "phaseConfigurations": {
+    "contribution": {
+      "standard:phase_timeout": {
+        "seconds": 60
+      }
+    },
+    "results": {
+      "standard:phase_timeout": {
+        "seconds": 60
+      }
+    }
+  },
+  "properties": {
+    "primitive": {
+      "endowment": 20,
+      "mpcr": 0.4,
+      "wholeTokens": true,
+      "elicitBeliefs": false,
+      "revealIds": false,
+      "threshold": {
+        "amount": 40,
+        "refund": true
+      }
+    }
+  }
+}

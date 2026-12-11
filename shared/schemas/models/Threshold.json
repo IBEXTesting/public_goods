@@ -1,0 +1,22 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Threshold",
+  "description": "The threshold treatment: the pool pays only if enough is contributed.",
+  "type": "object",
+  "properties": {
+    "amount": {
+      "type": "number",
+      "exclusiveMinimum": 0,
+      "description": "Tokens the group must contribute in total."
+    },
+    "refund": {
+      "type": "boolean",
+      "description": "Below the threshold: contributions are returned (true) or lost (false)."
+    }
+  },
+  "required": [
+    "amount",
+    "refund"
+  ],
+  "additionalProperties": false
+}
